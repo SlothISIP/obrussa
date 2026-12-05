@@ -1,0 +1,30 @@
+{
+ "cv_mean_auc": 0.8417456521976371,
+ "hparams": {
+  "T": 1,
+  "batch": 256,
+  "cells": [
+   "ds.f1-n500-s10",
+   "ds.f1-n500-s9",
+   "ds.f3-n500-s10",
+   "ds.f3-n500-s9",
+   "ds.f5-n500-s10",
+   "ds.f5-n500-s9"
+  ],
+  "d": 32,
+  "epochs": 30,
+  "lr": 0.001,
+  "neg_keep": 0.25,
+  "pos_weight": "sqrt(negatives/positives)",
+  "positives": 3896,
+  "samples": 28597,
+  "seed": 0,
+  "tail_s": 10.0,
+  "train_auc": 0.8932579388708668,
+  "weight_decay": 0.0001
+ },
+ "k": 90,
+ "model_id": "ls-caa9b57be50ab482",
+ "n_draw": 128,
+ "weights_sha256": "bb378543b1194d005292946250f4f809cf292a2f3fc75fd2a51c261cf3e54339"
+}

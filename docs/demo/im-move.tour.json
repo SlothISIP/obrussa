@@ -1,0 +1,31 @@
+{
+  "title": "Moving an imported part — a check in the real window",
+  "about": "Checks in the real window that the view and the inspection shape follow an imported part when it moves. In the machinery space demo scene an HV run is recommended; then the imported part “Compressed air tank” is moved with “Move” onto the straight stretch of the HV cable (Y 1205) and the HV run is checked again with “Reverify”. Before the fix the view did not change and the reverify passed. After two undos (the re-check record, the move) the reverify must pass again. A check screenplay without captions: pwsh scripts/tour.ps1 docs/demo/im-move.tour.json build/im/<take>.",
+  "fps": 2,
+  "size": [1920, 960],
+  "pos": [-9000, 0],
+  "steps": [
+    {"op": "layout", "nl_h": 200},
+    {"op": "demo", "kind": "demo", "ref": "d", "expect": {"hud": "runs 0"}},
+    {"op": "camera", "yaw": 0.0, "pitch": 1.45, "dist": 3045, "target": [4000, 1200, 896], "ms": 0},
+    {"op": "type", "text": "recommend from the generator HV terminal to the switchboard panel HV input", "cps": 40},
+    {"op": "enter", "expect": {"armed": true, "preview": "Recommend Generator HV terminal → Switchboard panel HV input"}},
+    {"op": "run", "ref": "r1", "expect": {"hud": "runs 1 (draft 0 · stale 0 · verified 1 · failed 0)"}},
+    {"op": "deselect"},
+    {"op": "wait", "ms": 1000},
+    {"op": "pick", "starts": "Compressed air tank", "ref": "pk"},
+    {"op": "tool", "text": "Move"},
+    {"op": "wait", "ms": 1000},
+    {"op": "mm", "y": 1205, "ref": "mv", "expect": {"hud": "runs 1 (draft 0 · stale 1 · verified 0 · failed 0)", "checks": "1 failed", "check_row": "-12.0 < 0.0"}},
+    {"op": "wait", "ms": 1000},
+    {"op": "select_run", "name": "HV", "ref": "hv"},
+    {"op": "tool", "text": "Reverify", "ref": "rv", "expect": {"hud": "stale 0 · verified 0 · failed 1", "dialog": "Measured -12.0 mm (limit 0.0 mm)"}},
+    {"op": "wait", "ms": 1000},
+    {"op": "tool", "text": "Undo", "ref": "u1", "expect": {"hud": "stale 1 · verified 0 · failed 0"}},
+    {"op": "tool", "text": "Undo", "ref": "u2", "expect": {"checks": "All passed"}},
+    {"op": "wait", "ms": 1000},
+    {"op": "select_run", "name": "HV"},
+    {"op": "tool", "text": "Reverify", "ref": "back", "expect": {"hud": "stale 0 · verified 1 · failed 0"}},
+    {"op": "wait", "ms": 1000}
+  ]
+}

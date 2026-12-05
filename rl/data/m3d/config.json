@@ -1,0 +1,29 @@
+{
+ "M": 16,
+ "arms": [
+  "B2",
+  "B3"
+ ],
+ "data_manifest_sha256": "cb40ecbe49f4e5897734d0072a1acdb1d3f9a14fcbfe89061b13eb66e64c60d7",
+ "g_off": {
+  "g_b3": {
+   "gate_cells_mean": 0.00918857966275779,
+   "lower": 0.0011058457404185629,
+   "mean": 0.008294616711670233,
+   "passed": true
+  },
+  "g_l3": {
+   "gate_cells_mean": 0.00378120030002793,
+   "lower": -0.0008405996658786483,
+   "mean": 0.005095558623908675,
+   "passed": false,
+   "ref": "B3"
+  }
+ },
+ "goff_sha256": "89449c74772da1707d8515bfe42662315c07ba05861ce3f6df7e4970451eb8a0",
+ "k": 90,
+ "model_id": "h3-67240072a060698b",
+ "n_draw": 128,
+ "weights_file": "h3-67240072a060698b.json",
+ "weights_sha256": "65bbba9b12f3b6033e554a12a5e723b86f977f864db06928cba5e93b68adf0d0"
+}

@@ -1,0 +1,11 @@
+5 cells, 90 runs of the file
+  rand k  70  mean routed  165.000  (10 runs)   <- pick
+  rand k  45  mean routed  164.300  (10 runs)
+  mix  k  30  mean routed  164.100  (10 runs)
+  mix  k  45  mean routed  164.100  (10 runs)
+  blk  k  45  mean routed  164.100  (10 runs)
+  mix  k  70  mean routed  164.000  (10 runs)
+  blk  k  30  mean routed  163.900  (10 runs)
+  rand k  30  mean routed  163.500  (10 runs)
+  blk  k  70  mean routed  161.700  (10 runs)
+pick: {"mode": "rand", "k": 70}

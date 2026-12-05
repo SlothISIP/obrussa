@@ -1,0 +1,28 @@
+{
+ "canon_fnv": "25a6ec3c4d82c5ee",
+ "canon_sha256": "2e14ca4c71b7fc3c057b326bab424e1014f5c7fc819b58f67c28998fcb0ad44b",
+ "corpus_sha256": "638234c6e04d1edc18d315067c1349525f9996e20b7802eecefd265cab0923e5",
+ "dir": "build/bench",
+ "dirty": true,
+ "exe_sha256": "66c46e875261eb4ad093a9d61b35f8f39dbe87f0dad24a84a2d942588af7b11e",
+ "head": "845a688",
+ "rows": 1000,
+ "scene_filter": [],
+ "scenes": 240,
+ "shards": [
+  "shard.0.jsonl",
+  "shard.1.jsonl",
+  "shard.10.jsonl",
+  "shard.11.jsonl",
+  "shard.2.jsonl",
+  "shard.3.jsonl",
+  "shard.4.jsonl",
+  "shard.5.jsonl",
+  "shard.6.jsonl",
+  "shard.7.jsonl",
+  "shard.8.jsonl",
+  "shard.9.jsonl"
+ ],
+ "split_fnv": "40cd7d5af0a7387c",
+ "tries": 21310
+}

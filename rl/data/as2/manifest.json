@@ -1,0 +1,111 @@
+{
+ "arms": {
+  "E": {
+   "args": {
+    "aggregate": false,
+    "anchor": false,
+    "arm": "E",
+    "epochs": 40,
+    "epochs0": 80,
+    "eval_sims": 16,
+    "games100": 4,
+    "games25": 8,
+    "lam": 0.5,
+    "min_gain": 0.1,
+    "patience": 2,
+    "rounds": 4,
+    "sharpen": 1.0,
+    "sims": 48,
+    "value_target": "q"
+   },
+   "file": "E/model.json",
+   "model": "as-1566ac6bcdcb3091",
+   "rounds": [
+    {
+     "fit100": 65.53333333333333,
+     "invalid": 0,
+     "model": "as-1566ac6bcdcb3091",
+     "round": 0,
+     "val100": 62.1,
+     "val25": 17.9
+    },
+    {
+     "fit100": 65.73333333333333,
+     "invalid": 0,
+     "model": "as-2262ae63f8718a33",
+     "round": 1,
+     "val100": 61.7,
+     "val25": 17.8
+    },
+    {
+     "fit100": 63.13333333333333,
+     "invalid": 0,
+     "model": "as-7aa6c5adce86b632",
+     "round": 2,
+     "val100": 59.2,
+     "val25": 17.4
+    }
+   ],
+   "selected_round": 0,
+   "sha256": "c8784e2dff5217ca2381a8b38f2d37d17e7b95fe8ed3c7602c93ca148a968f18"
+  },
+  "EB": {
+   "args": {
+    "aggregate": false,
+    "anchor": false,
+    "arm": "EB",
+    "epochs": 40,
+    "epochs0": 80,
+    "eval_sims": 16,
+    "games100": 4,
+    "games25": 8,
+    "lam": 0.5,
+    "min_gain": 0.1,
+    "patience": 2,
+    "rounds": 4,
+    "sharpen": 1.0,
+    "sims": 48,
+    "value_target": "q"
+   },
+   "file": "EB/model.json",
+   "model": "as-26d466d4c9db333e",
+   "rounds": [
+    {
+     "fit100": 65.93333333333334,
+     "invalid": 0,
+     "model": "as-26d466d4c9db333e",
+     "round": 0,
+     "val100": 62.4,
+     "val25": 17.9
+    },
+    {
+     "fit100": 65.73333333333333,
+     "invalid": 0,
+     "model": "as-93c7ef000c9bc5e2",
+     "round": 1,
+     "val100": 62.1,
+     "val25": 17.6
+    },
+    {
+     "fit100": 64.06666666666666,
+     "invalid": 0,
+     "model": "as-43176816919ab8b3",
+     "round": 2,
+     "val100": 61.5,
+     "val25": 17.5
+    }
+   ],
+   "selected_round": 0,
+   "sha256": "23e5ab2eedaacc0e0cba52def75c17e12b06450cb0246257f4173394bbc4dd5c"
+  }
+ },
+ "control": {
+  "file": "control/untrained.json",
+  "model": "as-c82bea43806cf5cb",
+  "sha256": "d803fb354321e77e7d9869525c1c49e3d11d8b016261e3db1b1e319547fa7aff"
+ },
+ "format": "as2-manifest-1",
+ "labels_sha256": "c60eb6220ea0d1ea3be3aec0ce99f20b0c4f01f8d026ade015ffb6b960965f56",
+ "selected_arm": "EB",
+ "selected_model": "as-26d466d4c9db333e"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "G2",
+  "scene": "box obstacle on the straight",
+  "expect": "detour, C-CLASH pass"
+}

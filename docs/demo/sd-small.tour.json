@@ -1,0 +1,42 @@
+{
+  "title": "Small behaviours of the window — a check in the real window",
+  "about": "Checks several small behaviours of the window in the real window. In the machinery space demo scene an HV run is recommended and “connect all” joins three more systems: the 3D view is drawn behind the progress dialog of Recommend all too (view_lost 0), the head line of the checks panel says which run the verdict is for, the C-SEG row reads “Clearance between runs”, the relation sign of a passing row follows the numbers shown (72.0 = 72.0), and picking a run sends one VerifyReport and does not read the document again. When a 220 mm box is placed at X 4150 · Y 1205 · Z 450 with “Place”, the X Y Z fields empty when the tool changes, and the “Reverify” failure box of the HV run is one line of code and one line of numbers. Then the 85-run ship document is opened: the first row of the run list is the run with the smallest id, picking another run again takes one VerifyReport without reading the document again, the 451st tray picked in the 3D view is picked in the model tree, and switching off the “401–472” row of the tray group hides 72. keep_going: the tour goes on to the end when an expectation fails and lists every failure (the red take on a build before the fix). A check screenplay without captions: pwsh scripts/tour.ps1 docs/demo/sd-small.tour.json build/sd/<take>.",
+  "fps": 2,
+  "size": [1920, 960],
+  "pos": [-9000, 0],
+  "keep_going": true,
+  "docs": [
+    {"from": "build/n6/demo/f1-n100-s23.rL.obrussa", "to": "build/sd/docs/f1-n100-s23.rL.obrussa"}
+  ],
+  "steps": [
+    {"op": "layout", "nl_h": 200},
+    {"op": "demo", "kind": "demo", "ref": "d", "expect": {"hud": "runs 0"}},
+    {"op": "camera", "yaw": 0.0, "pitch": 1.45, "dist": 3045, "target": [4000, 1200, 896], "ms": 0},
+    {"op": "type", "text": "recommend from the generator HV terminal to the switchboard panel HV input", "cps": 40},
+    {"op": "enter", "expect": {"armed": true, "preview": "Recommend Generator HV terminal → Switchboard panel HV input"}},
+    {"op": "run", "ref": "r1", "expect": {"hud": "runs 1 (draft 0 · stale 0 · verified 1 · failed 0)", "view_lost": 0}},
+    {"op": "clear"},
+    {"op": "type", "text": "connect all", "cps": 40},
+    {"op": "enter", "expect": {"armed": true, "preview": "Recommend all: 3 pairs"}},
+    {"op": "run", "ref": "q", "expect": {"hud": "runs 4 (draft 0 · stale 0 · verified 4 · failed 0)", "view_lost": 0}},
+    {"op": "select_run", "name": "HV", "ref": "hv", "expect": {"checks": "HV run Generator HV terminal → Switchboard panel HV input — <b", "check_row": "C-SEG Clearance between runs | passed ×3 | 407.8 > 300.0"}},
+    {"op": "select_run", "name": "LV signal", "ref": "lv", "expect": {"checks": "LV signal run Machinery control panel signal terminal → Emergency switchboard signal terminal — <b", "check_row": "C-BEND Bend radius | passed ×14 | 72.0 = 72.0", "calls": {"VerifyReport": 1}, "pulls": 0}},
+    {"op": "select_run", "name": "HV", "ref": "hv2", "expect": {"check_row": "C-BEND Bend radius | passed ×14 | 192.0 = 192.0", "calls": {"VerifyReport": 1}, "pulls": 0}},
+    {"op": "deselect"},
+    {"op": "tool", "text": "Box size…", "answer": "220 220 220", "hold_ms": 600},
+    {"op": "tool", "text": "Place"},
+    {"op": "mm", "x": 4150, "y": 1205, "z": 450, "cps": 40, "ref": "pl", "expect": {"hud": "Parts 468 · ports 8 · runs 4 (draft 0 · stale 4 · verified 0 · failed 0)", "mm_fields": "4150,1205,450"}},
+    {"op": "tool", "text": "Select", "ref": "sel", "expect": {"mm_fields": ",,"}},
+    {"op": "select_run", "name": "HV", "ref": "hvf", "expect": {"checks": "1 failed", "check_row": "C-CLASH Clash | failed | -12.0 < 0.0"}},
+    {"op": "tool", "text": "Reverify", "hold_ms": 1500, "ref": "rv", "expect": {"hud": "stale 3 · verified 0 · failed 1", "dialog": "Code: C-CLASH (Clash)\nMeasured -12.0 mm (limit 0.0 mm)", "dialog_is": "Reverify failed\nCode: C-CLASH (Clash)\nMeasured -12.0 mm (limit 0.0 mm)"}},
+    {"op": "deselect"},
+    {"op": "open", "path": "../../build/sd/docs/f1-n100-s23.rL.obrussa", "ref": "L", "show_ms": 1000, "expect": {"pack": "marine.dnv.v1", "hud": "runs 85 (draft 0 · stale 0 · verified 85 · failed 0)", "run_first": "LV power run PX_Z0L00.A → PX_Z0L00.B", "checks": "LV power run PX_Z0L00.A → PX_Z0L00.B — <b"}},
+    {"op": "select_run", "name": "SG_Z0L00.A", "ref": "L1", "expect": {"checks": "LV signal run SG_Z0L00.A → SG_Z0L00.B — <b", "calls": {"VerifyReport": 1}, "pulls": 0}},
+    {"op": "deselect"},
+    {"op": "view_select", "id": "06GVH6B4R4K7YF4END1BX4V742", "ref": "vs", "expect": {"tree_sel": "WK_Z2_B0_L1_S"}},
+    {"op": "deselect"},
+    {"op": "tree_check", "text": "401–472", "on": false, "ref": "th", "expect": {"hud": "hidden 72"}},
+    {"op": "tree_check", "text": "401–472", "on": true, "ref": "ts"},
+    {"op": "wait", "ms": 1000}
+  ]
+}

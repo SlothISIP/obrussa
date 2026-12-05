@@ -1,0 +1,5 @@
+{
+  "id": "G5",
+  "scene": "waste downhill",
+  "expect": "slope >= 0.02"
+}

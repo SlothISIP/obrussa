@@ -1,0 +1,233 @@
+row G1 n_seq=26 n_ok=26 first_ok=0 pops=441 pushed=440 cut_fit=121 dup=0 cap=false n_island=48 n_edge=73 graph_fp=ac32e14c4357c504 cell=20
+  seq G1 0 solved corners=6 len=9861.000 B=6 L=9183.069 h=6c91105a08bf81e3
+  seq G1 1 solved corners=6 len=14861.000 B=6 L=14152.499 h=1ceac72512651cc3
+  seq G1 2 solved corners=10 len=26677.000 B=10 L=25513.772 h=c74f9858b29603d
+  seq G1 3 solved corners=10 len=27877.000 B=10 L=26744.342 h=a332403d3f0aeb6f
+  seq G1 4 solved corners=12 len=27891.000 B=12 L=26515.694 h=3922123298a89d35
+  seq G1 5 solved corners=12 len=29091.000 B=12 L=27746.264 h=c9feb2edea2da7a7
+  seq G1 6 solved corners=12 len=30543.636 B=12 L=29137.760 h=19cfd7ed1919ac9f
+  seq G1 7 solved corners=12 len=31743.636 B=12 L=30368.330 h=813147690cebc799
+  seq G1 8 solved corners=14 len=31757.636 B=14 L=30139.681 h=19c008fcb03979f7
+  seq G1 9 solved corners=14 len=31805.682 B=14 L=30267.593 h=b262e95fd89c5837
+  seq G1 10 solved corners=14 len=31812.692 B=14 L=30194.738 h=9a4f3b9433c3db89
+  seq G1 11 solved corners=14 len=32957.636 B=14 L=31370.251 h=9a232b9bef9c9d91
+  seq G1 12 solved corners=16 len=32952.738 B=16 L=31202.571 h=112b9253c8d75ed7
+  seq G1 13 solved corners=14 len=33005.682 B=14 L=31498.163 h=94adf1bddd0227d1
+  seq G1 14 solved corners=14 len=33012.692 B=14 L=31425.308 h=3edac8f3c62016b
+  seq G1 15 solved corners=16 len=33019.682 B=16 L=31269.515 h=f54a102eabb7c18f
+  seq G1 16 solved corners=16 len=34152.738 B=16 L=32433.141 h=4725dbc41a30a871
+  seq G1 17 solved corners=16 len=34219.682 B=16 L=32500.085 h=650ec33703c53109
+  seq G1 18 solved corners=16 len=35679.328 B=16 L=33818.725 h=1c98fc67266528b
+  seq G1 19 solved corners=18 len=36819.374 B=18 L=34826.559 h=b9b8993cafb897a9
+  seq G1 20 solved corners=16 len=36879.328 B=16 L=35049.295 h=53d4324d506838b5
+  seq G1 21 solved corners=18 len=36941.374 B=18 L=34948.559 h=4678530c8e5dcad3
+  seq G1 22 solved corners=18 len=38019.374 B=18 L=36057.129 h=671c52d179a3c58b
+  seq G1 23 solved corners=20 len=38081.420 B=20 L=35956.392 h=d2908949e2f192c9
+  seq G1 24 solved corners=18 len=38141.374 B=18 L=36179.129 h=19c07e907cb84b3d
+  seq G1 25 solved corners=20 len=39281.420 B=20 L=37186.962 h=5d8dfa283799deab
+row G2 n_seq=32 n_ok=32 first_ok=0 pops=728 pushed=800 cut_fit=448 dup=0 cap=false n_island=48 n_edge=73 graph_fp=9aae13372dc602eb cell=20
+  seq G2 0 solved corners=6 len=12251.000 B=6 L=11542.499 h=bfcaf19afcfd8e83
+  seq G2 1 solved corners=6 len=13671.000 B=6 L=12993.069 h=74da2f93d0ef2d6d
+  seq G2 2 solved corners=11 len=24223.064 B=11 L=23128.191 h=e76e458f74519aea
+  seq G2 3 solved corners=10 len=24287.000 B=10 L=23154.342 h=e141d9db7de1b74b
+  seq G2 4 solved corners=13 len=25437.064 B=13 L=24130.113 h=2c3cec9307fad19a
+  seq G2 5 solved corners=12 len=25501.000 B=12 L=24156.264 h=4204eba2eb2cbacf
+  seq G2 6 solved corners=13 len=28089.700 B=13 L=26752.179 h=da250c91f2a4681e
+  seq G2 7 solved corners=12 len=28153.636 B=12 L=26778.330 h=77665c06e525dbbb
+  seq G2 8 solved corners=11 len=29003.064 B=11 L=27877.621 h=a575ef58d3fcd702
+  seq G2 9 solved corners=10 len=29067.000 B=10 L=27903.772 h=e3b5239e2f1c2d83
+  seq G2 10 solved corners=15 len=29303.700 B=15 L=27754.100 h=cca9f31ed3ae5fce
+  seq G2 11 solved corners=15 len=29351.746 B=15 L=27882.012 h=5f4ab800ac31ce4
+  seq G2 12 solved corners=14 len=29367.636 B=14 L=27780.251 h=bf6619d548be803f
+  seq G2 13 solved corners=15 len=29358.756 B=15 L=27809.157 h=9bbc8742b59dbb40
+  seq G2 14 solved corners=14 len=29415.682 B=14 L=27908.163 h=ac1a582235286fd5
+  seq G2 15 solved corners=14 len=29422.692 B=14 L=27835.308 h=30ec24548b261a01
+  seq G2 16 solved corners=13 len=30217.064 B=13 L=28879.543 h=bf3d579fcbb8ef72
+  seq G2 17 solved corners=12 len=30281.000 B=12 L=28905.694 h=950f03858f6ba967
+  seq G2 18 solved corners=17 len=30498.802 B=17 L=28816.990 h=dcf68984cbd18b8
+  seq G2 19 solved corners=16 len=30562.738 B=16 L=28843.141 h=317d6e1d6d48939
+  seq G2 20 solved corners=17 len=30565.746 B=17 L=28883.934 h=d9ffcbfea6df3f14
+  seq G2 21 solved corners=16 len=30629.682 B=16 L=28910.085 h=df1a7aa833406139
+  seq G2 22 solved corners=13 len=32869.700 B=13 L=31501.608 h=5b8c930e76763be6
+  seq G2 23 solved corners=12 len=32933.636 B=12 L=31527.760 h=e297504d2faed7b3
+  seq G2 24 solved corners=17 len=33225.392 B=17 L=31433.144 h=d38b0685bfa9f604
+  seq G2 25 solved corners=16 len=33289.328 B=16 L=31459.295 h=ec59ee113dd040b1
+  seq G2 26 solved corners=15 len=34083.700 B=15 L=32503.530 h=18e881c8ac9e2656
+  seq G2 27 solved corners=15 len=34131.746 B=15 L=32631.442 h=8dac54faea41ef44
+  seq G2 28 solved corners=14 len=34147.636 B=14 L=32529.681 h=2f52222ba5b4e717
+  seq G2 29 solved corners=15 len=34138.756 B=15 L=32558.587 h=cec8f0ee274b81f0
+  seq G2 30 solved corners=14 len=34195.682 B=14 L=32657.593 h=889e3750e5a6ccad
+  seq G2 31 solved corners=14 len=34202.692 B=14 L=32584.738 h=8e2b54e95c408c59
+row F1 n_seq=14 n_ok=14 first_ok=0 pops=288 pushed=287 cut_fit=60 dup=0 cap=false n_island=48 n_edge=65 graph_fp=475d6b9db5a5ce3a cell=20
+  seq F1 0 solved corners=7 len=16270.000 B=7 L=15888.918 h=57ee21b864e475a5
+  seq F1 1 solved corners=9 len=17455.692 B=9 L=16965.729 h=8be2a258526854f5
+  seq F1 2 solved corners=9 len=17484.000 B=9 L=16994.037 h=d15480fd000af3f1
+  seq F1 3 solved corners=11 len=17455.692 B=11 L=16856.849 h=67014e66f445a767
+  seq F1 4 solved corners=7 len=20830.000 B=7 L=20448.918 h=bacf655c52bcd6ed
+  seq F1 5 solved corners=9 len=21344.000 B=9 L=20854.037 h=49926fb27a3c5bef
+  seq F1 6 solved corners=9 len=22015.692 B=9 L=21525.729 h=a79c7a7d4ab775bd
+  seq F1 7 solved corners=9 len=22044.000 B=9 L=21554.037 h=97a4537bda19c199
+  seq F1 8 solved corners=11 len=22015.692 B=11 L=21416.849 h=5875de5abae11fcf
+  seq F1 9 solved corners=9 len=22984.000 B=9 L=22494.037 h=8a2734918ccf22bf
+  seq F1 10 solved corners=13 len=25658.692 B=13 L=24950.968 h=2b94752563763aa7
+  seq F1 11 solved corners=13 len=27298.692 B=13 L=26590.968 h=85e0d97affb18077
+  seq F1 12 solved corners=13 len=28729.692 B=13 L=28021.968 h=9e24d9b0f85d83cb
+  seq F1 13 solved corners=13 len=30369.692 B=13 L=29661.968 h=5a6de0c7ac1f1d1b
+row F2 n_seq=2 n_ok=2 first_ok=0 pops=76 pushed=75 cut_fit=16 dup=0 cap=false n_island=48 n_edge=62 graph_fp=448bcbfc70cb9cd8 cell=20
+  seq F2 0 solved corners=7 len=18319.000 B=7 L=18003.246 h=465c1176f3eb94e7
+  seq F2 1 solved corners=7 len=22659.000 B=7 L=22343.246 h=cd7aca9caaa03c57
+row F3 n_seq=2 n_ok=2 first_ok=0 pops=76 pushed=75 cut_fit=16 dup=0 cap=false n_island=48 n_edge=62 graph_fp=483a194dd8615065 cell=20
+  seq F3 0 solved corners=7 len=13760.000 B=7 L=13444.246 h=c78e3c6c546199e5
+  seq F3 1 solved corners=7 len=17880.000 B=7 L=17564.246 h=735761db5d39ad05
+row F4 n_seq=2 n_ok=2 first_ok=0 pops=76 pushed=75 cut_fit=16 dup=0 cap=false n_island=48 n_edge=62 graph_fp=da6f383e754ac1ab cell=20
+  seq F4 0 solved corners=7 len=15190.000 B=7 L=14874.246 h=2186ab5317d3bc14
+  seq F4 1 solved corners=7 len=17490.000 B=7 L=17174.246 h=ce20aec394421d02
+row F5 n_seq=16 n_ok=16 first_ok=0 pops=290 pushed=289 cut_fit=60 dup=0 cap=false n_island=48 n_edge=65 graph_fp=c2321355693085cb cell=20
+  seq F5 0 solved corners=7 len=17292.030 B=7 L=16984.524 h=ee901a1979c335bd
+  seq F5 1 solved corners=6 len=17355.000 B=6 L=17028.358 h=6e4bef74e4db7346
+  seq F5 2 solved corners=7 len=20972.030 B=7 L=20664.524 h=ac0126a1d3109d13
+  seq F5 3 solved corners=6 len=21035.000 B=6 L=20708.358 h=b422b9a9b2421ee8
+  seq F5 4 solved corners=11 len=27686.030 B=11 L=27160.762 h=9cbd55b7ae29d0e9
+  seq F5 5 solved corners=13 len=27686.030 B=13 L=27051.882 h=390ac42f52897369
+  seq F5 6 solved corners=10 len=27749.000 B=10 L=27204.597 h=57dd65389d5a3562
+  seq F5 7 solved corners=12 len=27749.000 B=12 L=27095.716 h=148e3382f81e44e2
+  seq F5 8 solved corners=11 len=30206.030 B=11 L=29680.762 h=d156a15cfad97343
+  seq F5 9 solved corners=13 len=30206.030 B=13 L=29571.882 h=4e88c565bc966073
+  seq F5 10 solved corners=10 len=30269.000 B=10 L=29724.597 h=ffb02610a913ad58
+  seq F5 11 solved corners=12 len=30269.000 B=12 L=29615.716 h=e45b023ed8f60cc8
+  seq F5 12 solved corners=15 len=31607.722 B=15 L=30864.693 h=f8cdd099d3c005a9
+  seq F5 13 solved corners=14 len=31670.692 B=14 L=30908.528 h=6049bb87afbc48a2
+  seq F5 14 solved corners=15 len=34127.722 B=15 L=33384.693 h=2936834c2a791e93
+  seq F5 15 solved corners=14 len=34190.692 B=14 L=33428.528 h=c41c67251490bb68
+row F6 n_seq=16 n_ok=16 first_ok=0 pops=290 pushed=289 cut_fit=60 dup=0 cap=false n_island=48 n_edge=65 graph_fp=9cbad975e16cee78 cell=20
+  seq F6 0 solved corners=7 len=18362.030 B=7 L=18054.524 h=9504e6c33be6a05f
+  seq F6 1 solved corners=6 len=18425.000 B=6 L=18098.358 h=8cb5cc99b053b44
+  seq F6 2 solved corners=7 len=21102.030 B=7 L=20794.524 h=9b20ad4af7ecf097
+  seq F6 3 solved corners=6 len=21165.000 B=6 L=20838.358 h=6bbc0d94146aeb6c
+  seq F6 4 solved corners=11 len=25402.030 B=11 L=24876.762 h=77f12b552d14a0bd
+  seq F6 5 solved corners=10 len=25465.000 B=10 L=24920.597 h=71dc5404a212ffb6
+  seq F6 6 solved corners=13 len=26616.030 B=13 L=25981.882 h=b7b23496f08ac179
+  seq F6 7 solved corners=12 len=26679.000 B=12 L=26025.716 h=fdf3070e352c3752
+  seq F6 8 solved corners=11 len=28862.030 B=11 L=28336.762 h=285cd8d4046ccb55
+  seq F6 9 solved corners=10 len=28925.000 B=10 L=28380.597 h=514db80ff9be24de
+  seq F6 10 solved corners=13 len=30076.030 B=13 L=29441.882 h=9acb518a0fb79211
+  seq F6 11 solved corners=12 len=30139.000 B=12 L=29485.716 h=c7b8882f3d94db3a
+  seq F6 12 solved corners=15 len=30537.722 B=15 L=29794.693 h=a3d8589bad1375f9
+  seq F6 13 solved corners=14 len=30600.692 B=14 L=29838.528 h=5bfb1caab7989cd2
+  seq F6 14 solved corners=15 len=33997.722 B=15 L=33254.693 h=f1fa17c910964211
+  seq F6 15 solved corners=14 len=34060.692 B=14 L=33298.528 h=9f1b9bb8d2bbeb3a
+row F7 n_seq=26 n_ok=26 first_ok=0 pops=922 pushed=921 cut_fit=256 dup=0 cap=false n_island=48 n_edge=70 graph_fp=31b8aaad3a7287a8 cell=20
+  seq F7 0 solved corners=7 len=20030.000 B=7 L=19540.037 h=2aefd4a0f8abcd1f
+  seq F7 1 solved corners=7 len=23270.000 B=7 L=22780.037 h=3565223f3d5b97c3
+  seq F7 2 solved corners=11 len=29984.000 B=11 L=29214.058 h=371ef7fccc6b4815
+  seq F7 3 solved corners=13 len=29984.000 B=13 L=29074.069 h=80b99aaf79b6b567
+  seq F7 4 solved corners=11 len=32944.000 B=11 L=32174.058 h=39b4ac241ff48eff
+  seq F7 5 solved corners=13 len=32944.000 B=13 L=32034.069 h=fbdab5ae9b88bb91
+  seq F7 6 solved corners=13 len=33850.636 B=13 L=32940.704 h=c522075c6f2c0d97
+  seq F7 7 solved corners=15 len=33850.636 B=15 L=32800.715 h=52f09ce37be38e89
+  seq F7 8 solved corners=15 len=33905.692 B=15 L=32855.771 h=e64f6f8416c51f53
+  seq F7 9 solved corners=17 len=35045.738 B=17 L=33886.476 h=b10599af5906f963
+  seq F7 10 solved corners=15 len=35112.682 B=15 L=34093.409 h=d9bf3f4e96f5a959
+  seq F7 11 solved corners=17 len=35112.682 B=17 L=33953.420 h=675c8808304f63eb
+  seq F7 12 solved corners=13 len=36810.636 B=13 L=35900.704 h=8d04f7076403c461
+  seq F7 13 solved corners=15 len=36810.636 B=15 L=35760.715 h=816b93c59eb1cdd3
+  seq F7 14 solved corners=15 len=36865.692 B=15 L=35815.771 h=ef4ffc13ea868ed5
+  seq F7 15 solved corners=17 len=37772.328 B=17 L=36582.418 h=5e2636b0e229ee8d
+  seq F7 16 solved corners=17 len=38005.738 B=17 L=36846.476 h=4a1c7d2409c4e0fd
+  seq F7 17 solved corners=15 len=38072.682 B=15 L=37053.409 h=dbf444caebb7c6db
+  seq F7 18 solved corners=17 len=38072.682 B=17 L=36913.420 h=d2341e021140be5d
+  seq F7 19 solved corners=19 len=38912.374 B=19 L=37613.123 h=7b61bfc93c34f955
+  seq F7 20 solved corners=19 len=39034.374 B=19 L=37735.123 h=8d2f74d464877797
+  seq F7 21 solved corners=21 len=40174.420 B=21 L=38765.828 h=dbbfe62bbeb5dfb7
+  seq F7 22 solved corners=17 len=40732.328 B=17 L=39542.418 h=d3442efc00e91d1f
+  seq F7 23 solved corners=19 len=41872.374 B=19 L=40573.123 h=c441600e59dcf07f
+  seq F7 24 solved corners=19 len=41994.374 B=19 L=40695.123 h=9048d8fdfdbe0131
+  seq F7 25 solved corners=21 len=43134.420 B=21 L=41725.828 h=ed212405c85a439
+row F8 n_seq=26 n_ok=26 first_ok=0 pops=922 pushed=921 cut_fit=256 dup=0 cap=false n_island=48 n_edge=70 graph_fp=368ac44e35bacaee cell=20
+  seq F8 0 solved corners=7 len=20610.000 B=7 L=20120.037 h=ccc7e6ea91386549
+  seq F8 1 solved corners=7 len=23790.000 B=7 L=23300.037 h=f6d50f5155bb53f9
+  seq F8 2 solved corners=11 len=28090.000 B=11 L=27320.058 h=a7536e21b551076b
+  seq F8 3 solved corners=13 len=29304.000 B=13 L=28394.069 h=a5ded5669072eb47
+  seq F8 4 solved corners=11 len=31110.000 B=11 L=30340.058 h=8b8a1cc6fd2b59a1
+  seq F8 5 solved corners=13 len=31956.636 B=13 L=31046.704 h=356f5fd8740577b9
+  seq F8 6 solved corners=13 len=32324.000 B=13 L=31414.069 h=8f909a30e9657b75
+  seq F8 7 solved corners=15 len=33170.636 B=15 L=32120.715 h=518fddcef5753475
+  seq F8 8 solved corners=15 len=33218.682 B=15 L=32199.409 h=64738854764785c9
+  seq F8 9 solved corners=15 len=33225.692 B=15 L=32175.771 h=ef58e297047b3c0d
+  seq F8 10 solved corners=17 len=34365.738 B=17 L=33206.476 h=6ac65c6ab54fd841
+  seq F8 11 solved corners=17 len=34432.682 B=17 L=33273.420 h=b569af4aefa2bce5
+  seq F8 12 solved corners=13 len=34976.636 B=13 L=34066.704 h=1a4da638a9f980a7
+  seq F8 13 solved corners=15 len=36190.636 B=15 L=35140.715 h=65d9949eb882f03b
+  seq F8 14 solved corners=15 len=36238.682 B=15 L=35219.409 h=2929b8189eb57527
+  seq F8 15 solved corners=15 len=36245.692 B=15 L=35195.771 h=2ea7e04b93c315b3
+  seq F8 16 solved corners=17 len=37092.328 B=17 L=35902.418 h=2ae5d50f14d82053
+  seq F8 17 solved corners=17 len=37385.738 B=17 L=36226.476 h=bf635b3c48c6441f
+  seq F8 18 solved corners=17 len=37452.682 B=17 L=36293.420 h=7370b96eb9d5ed2b
+  seq F8 19 solved corners=19 len=38232.374 B=19 L=36933.123 h=e2984a1ceefc7b47
+  seq F8 20 solved corners=19 len=38354.374 B=19 L=37055.123 h=1043bf8a22e68203
+  seq F8 21 solved corners=21 len=39494.420 B=21 L=38085.828 h=fbbd9f8675dee47
+  seq F8 22 solved corners=17 len=40112.328 B=17 L=38922.418 h=5a46ed4c373809e1
+  seq F8 23 solved corners=19 len=41252.374 B=19 L=39953.123 h=e46a192b3057b94d
+  seq F8 24 solved corners=19 len=41374.374 B=19 L=40075.123 h=5401646b40374051
+  seq F8 25 solved corners=21 len=42514.420 B=21 L=41105.828 h=e77849a11520dbbd
+row F9 n_seq=14 n_ok=14 first_ok=0 pops=288 pushed=287 cut_fit=60 dup=0 cap=false n_island=48 n_edge=65 graph_fp=7dd8df8777af2233 cell=20
+  seq F9 0 solved corners=7 len=17728.000 B=7 L=17346.918 h=1631633a2e9d191f
+  seq F9 1 solved corners=9 len=17728.000 B=9 L=17238.037 h=4ec6d1aab0c7324d
+  seq F9 2 solved corners=9 len=17757.692 B=9 L=17267.729 h=f34851abe4bfa45d
+  seq F9 3 solved corners=11 len=18971.692 B=11 L=18372.849 h=731e55341d9df31
+  seq F9 4 solved corners=7 len=20528.000 B=7 L=20146.918 h=6657bb32bd235403
+  seq F9 5 solved corners=9 len=20528.000 B=9 L=20038.037 h=9f02f5884affdd51
+  seq F9 6 solved corners=9 len=20557.692 B=9 L=20067.729 h=a867965f48969811
+  seq F9 7 solved corners=11 len=21071.692 B=11 L=20472.849 h=436fb0b6a6d32b17
+  seq F9 8 solved corners=11 len=21771.692 B=11 L=21172.849 h=acab3f39e4639015
+  seq F9 9 solved corners=11 len=24171.000 B=11 L=23572.156 h=8d3a9d2ef55593a9
+  seq F9 10 solved corners=11 len=24471.692 B=11 L=23872.849 h=a00293e5ebd29c3b
+  seq F9 11 solved corners=11 len=27242.000 B=11 L=26643.156 h=b97ebd1a38a510d5
+  seq F9 12 solved corners=11 len=27571.000 B=11 L=26972.156 h=be282312c3775c1d
+  seq F9 13 solved corners=11 len=30642.000 B=11 L=30043.156 h=649cf4b8efac6b89
+row F10 n_seq=2 n_ok=2 first_ok=0 pops=276 pushed=275 cut_fit=60 dup=0 cap=false n_island=48 n_edge=65 graph_fp=6649d0522fe5b6fd cell=20
+  seq F10 0 solved corners=7 len=17918.000 B=7 L=17536.918 h=5e90663ab88209de
+  seq F10 1 solved corners=7 len=21538.000 B=7 L=21156.918 h=a8317c9dc76709e2
+row F11 n_seq=2 n_ok=2 first_ok=0 pops=76 pushed=75 cut_fit=16 dup=0 cap=false n_island=48 n_edge=62 graph_fp=6544acfa29cae956 cell=20
+  seq F11 0 solved corners=6 len=15930.000 B=6 L=15659.354 h=bd10f71df0dfd47d
+  seq F11 1 solved corners=6 len=19770.000 B=6 L=19499.354 h=da8c73d720cf8efd
+row F12 n_seq=2 n_ok=2 first_ok=0 pops=76 pushed=75 cut_fit=18 dup=0 cap=false n_island=48 n_edge=62 graph_fp=b414659c61bb38f2 cell=20
+  seq F12 0 solved corners=6 len=13976.000 B=6 L=13705.354 h=c09c56741042647d
+  seq F12 1 solved corners=6 len=18036.000 B=6 L=17765.354 h=2f745a63820afa3f
+row F13 n_seq=2 n_ok=2 first_ok=0 pops=76 pushed=75 cut_fit=16 dup=0 cap=false n_island=48 n_edge=62 graph_fp=e5773e7b2b28bdb0 cell=20
+  seq F13 0 solved corners=6 len=15490.000 B=6 L=15219.354 h=5e99b8f240f40bd8
+  seq F13 1 solved corners=6 len=17410.000 B=6 L=17139.354 h=1c97152c59e8327c
+row F14 n_seq=4 n_ok=4 first_ok=0 pops=78 pushed=77 cut_fit=16 dup=0 cap=false n_island=48 n_edge=62 graph_fp=7667abfddf6d338c cell=20
+  seq F14 0 solved corners=6 len=9818.000 B=6 L=9547.354 h=14af5258b47a48f
+  seq F14 1 solved corners=7 len=10392.442 B=7 L=10123.164 h=7771bef9fae874d0
+  seq F14 2 solved corners=6 len=11518.000 B=6 L=11247.354 h=b0751e9cba382639
+  seq F14 3 solved corners=7 len=12092.442 B=7 L=11823.164 h=c575293d107b31de
+row C1 n_seq=1 n_ok=1 first_ok=0 pops=25 pushed=24 cut_fit=6 dup=0 cap=false n_island=48 n_edge=65 graph_fp=ab49e7a26e45ce2e cell=20
+  seq C1 0 solved corners=7 len=13626.000 B=7 L=13248.547 h=8f70bfd3766cb258
+row C2 n_seq=1 n_ok=1 first_ok=0 pops=25 pushed=24 cut_fit=6 dup=0 cap=false n_island=48 n_edge=65 graph_fp=e439e79fd816d215 cell=20
+  seq C2 0 solved corners=7 len=13476.000 B=7 L=13098.547 h=184957ee3e5bf825
+row C3 n_seq=2 n_ok=2 first_ok=0 pops=46 pushed=45 cut_fit=16 dup=0 cap=false n_island=48 n_edge=65 graph_fp=b706e8006121c4fd cell=20
+  seq C3 0 solved corners=6 len=5935.412 B=6 L=5627.188 h=8b5881554361f20b
+  seq C3 1 solved corners=6 len=6000.000 B=6 L=5676.469 h=9832c196407d54bd
+row C4 n_seq=2 n_ok=2 first_ok=0 pops=27 pushed=26 cut_fit=7 dup=0 cap=false n_island=48 n_edge=65 graph_fp=50ed00487b7bde5f cell=20
+  seq C4 0 solved corners=7 len=13913.412 B=7 L=13551.266 h=de3bb6277cc40af3
+  seq C4 1 solved corners=7 len=13978.000 B=7 L=13600.547 h=ef557a23803d6801
+row C5 n_seq=2 n_ok=2 first_ok=0 pops=27 pushed=26 cut_fit=7 dup=0 cap=false n_island=48 n_edge=65 graph_fp=f18572697cd37b59 cell=20
+  seq C5 0 solved corners=7 len=13833.412 B=7 L=13471.266 h=a9df631732bcfbb
+  seq C5 1 solved corners=7 len=13898.000 B=7 L=13520.547 h=cfb3cff0573930d
+row C6 n_seq=2 n_ok=2 first_ok=0 pops=93 pushed=92 cut_fit=34 dup=6 cap=false n_island=48 n_edge=66 graph_fp=a77a80f236512577 cell=20
+  seq C6 0 solved corners=6 len=16095.412 B=6 L=15787.188 h=a244f813108d747e
+  seq C6 1 solved corners=6 len=16160.000 B=6 L=15836.469 h=7c7b8a7022be470
+row C7 n_seq=2 n_ok=2 first_ok=0 pops=47 pushed=46 cut_fit=17 dup=2 cap=false n_island=48 n_edge=65 graph_fp=63f6030ab73f514e cell=20
+  seq C7 0 solved corners=6 len=16215.412 B=6 L=15907.188 h=2fbdd8a19cbef53d
+  seq C7 1 solved corners=6 len=16280.000 B=6 L=15956.469 h=622f8beaf5f25a8b
+row C8 n_seq=2 n_ok=2 first_ok=0 pops=27 pushed=26 cut_fit=8 dup=0 cap=false n_island=48 n_edge=65 graph_fp=35831af426f4188b cell=20
+  seq C8 0 solved corners=6 len=9135.412 B=6 L=8827.188 h=ef72a29b951a972f
+  seq C8 1 solved corners=6 len=9200.000 B=6 L=8876.469 h=34f11204f81f8725
+row C9 n_seq=4 n_ok=4 first_ok=0 pops=53 pushed=52 cut_fit=16 dup=2 cap=false n_island=48 n_edge=65 graph_fp=76f5be0f58b35df3 cell=20
+  seq C9 0 solved corners=7 len=11077.308 B=7 L=10797.046 h=308303b3c59754e6
+  seq C9 1 solved corners=6 len=11135.412 B=6 L=10827.188 h=f7e8a3bee4593f47
+  seq C9 2 solved corners=7 len=11141.896 B=7 L=10846.327 h=f3aff2ef2e65d004
+  seq C9 3 solved corners=6 len=11200.000 B=6 L=10876.469 h=e91e8769c1175a4d
+echo family="er1" split="none" hops=null
+total rows=25 seq=206 ok=206 pairs_ok=25

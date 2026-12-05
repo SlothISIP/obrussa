@@ -1,0 +1,25 @@
+{
+ "names": [
+  "kill",
+  "live",
+  "frag",
+  "churn",
+  "deg"
+ ],
+ "rel": [
+  0.0287,
+  0.1788,
+  1.0,
+  1.1946,
+  0.0129
+ ],
+ "rel_definition": "rel[i] = rms[frag] / rms[i]; raw weight w[i] = z[i] * rel[i]; z = (0, 0, 1, 0, 0) is exactly the hand potential B4b",
+ "rms": [
+  34.178,
+  5.491,
+  0.982,
+  0.822,
+  76.016
+ ],
+ "source": "root-mean-square of each feature over all candidates of the sub-solves at B2 iterations 5, 20, 50, 100 (seed 1) on build/m3b f1-n500-s8, build/m0b f3-n500-s9, build/m3 f5-n500-s10, build/m3b f3-n500-s11 (design cells; no outcome used)"
+}

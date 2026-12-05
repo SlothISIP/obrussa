@@ -1,0 +1,58 @@
+{
+ "names": [
+  "kill",
+  "live",
+  "frag",
+  "churn",
+  "deg",
+  "frag2",
+  "exlen",
+  "fillb"
+ ],
+ "rms": [
+  34.178,
+  5.491,
+  0.982,
+  0.822,
+  76.016,
+  0.484,
+  10608.556,
+  3.084
+ ],
+ "rel": [
+  0.0287,
+  0.1788,
+  1.0,
+  1.1946,
+  0.0129,
+  2.03,
+  9.261e-05,
+  0.3186
+ ],
+ "rel_of_this_probe": [
+  0.02875,
+  0.1789,
+  1.0,
+  1.195,
+  0.01292,
+  2.03,
+  9.261e-05,
+  0.3186
+ ],
+ "candidates": 3634,
+ "per_cell": {
+  "f1-n500-s8": 899,
+  "f3-n500-s9": 969,
+  "f5-n500-s10": 681,
+  "f3-n500-s11": 1085
+ },
+ "rms_of_the_first_five_in_feature-scale.json": [
+  34.178,
+  5.491,
+  0.982,
+  0.822,
+  76.016
+ ],
+ "rel_definition": "rel[i] = rms[frag] / rms[i]; raw weight w[i] = z[i] * rel[i]; the first five entries of rel are those of feature-scale.json",
+ "source": "root-mean-square over all candidates of the sub-solves at B2 calls [5, 20, 50, 100] (seed 1) on ['f1-n500-s8', 'f3-n500-s9', 'f5-n500-s10', 'f3-n500-s11'] (design cells; no outcome used)"
+}

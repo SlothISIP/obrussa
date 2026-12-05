@@ -1,0 +1,22 @@
+{
+ "format": "obrussa-ship-families",
+ "version": 1,
+ "note": "M-1a registry (docs/orders/m1a-family-order.md). A family is a set of knobs on bench/ship/ship_gen.py; f1 is the ship as it was in S-1a and S-1b. The held-out families are sealed: nothing may be tuned on them, and a test opens them once per split (docs/rl-order.md section 11.3 style). Virtual ships, not real vessels.",
+ "families": {
+  "f1": {"role": "train", "label": "anchor: the S-1 ship (3 bays of 8 m, 3 decks of 3.6 m)", "knobs": {}},
+  "f2": {"role": "train", "label": "compact: 7.2 m bays, loads only on the two lower decks", "knobs": {"bay": 7200, "level_pool": [0, 1]}},
+  "f3": {"role": "train", "label": "tall: four decks, a second feeder for every third load", "knobs": {"n_lev": 4, "red_every": 3}},
+  "f4": {"role": "train", "label": "piping: water on every second load, fuel on every third, lighter cables, a signal run on every second load",
+         "knobs": {"wat_every": 2, "fuel_every": 3, "cab_mix": ["P6", "P2", "P2"], "sig_every": 2}},
+  "f5": {"role": "train", "label": "single shaft: two 10 m bays per zone, one shaft, a second feeder for every second load",
+         "knobs": {"zone_bays": 2, "bay": 10000, "red_every": 2}},
+  "f6": {"role": "heldout", "label": "long zone: four 7.2 m bays, two decks of 4 m (a structure no training family has)",
+         "knobs": {"zone_bays": 4, "bay": 7200, "lv_h": 4000, "n_lev": 2}},
+  "f7": {"role": "heldout", "label": "redundant: 8.8 m bays, a second feeder for every second load, little piping",
+         "knobs": {"bay": 8800, "red_every": 2, "wat_every": 4, "fuel_every": 6}},
+  "f8": {"role": "heldout", "label": "clustered: loads only in the two machinery-side bays of the two lower decks, much water",
+         "knobs": {"bay_pool": [0, 1], "level_pool": [0, 1], "red_every": 5, "wat_every": 2}}
+ },
+ "seeds": {"fit": [0, 1, 2, 3, 4, 5], "val": [6, 7], "dev": [8, 9, 10, 11], "heldout": [100, 101, 102, 103, 104, 105]},
+ "ladder": {"runs": [25, 100, 250, 500, 1000], "waste_per_zone": 4, "loads_nominal": 10, "loads_range": [4, 16], "tolerance": 0.05}
+}

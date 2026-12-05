@@ -1,0 +1,1486 @@
+{
+ "cells": [
+  "f1-n500-s9",
+  "f3-n500-s9",
+  "f5-n500-s9",
+  "f1-n500-s10",
+  "f3-n500-s10",
+  "f5-n500-s10"
+ ],
+ "files": {
+  "f1-n500-s10.s11.npz": {
+   "iters": 550,
+   "legalized": 0,
+   "positives": 42,
+   "routed": 295,
+   "sha256": "07ee5fcef368438233d5461b56bd7d687ce1dc8769ee7503d660e023634bde74",
+   "tail_positives": 37,
+   "valid": true,
+   "wall": 48.728
+  },
+  "f1-n500-s10.s12.npz": {
+   "iters": 599,
+   "legalized": 0,
+   "positives": 33,
+   "routed": 296,
+   "sha256": "53eed4003174945b083465059ca7e53e855d553945cb954e246522c124592177",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 49.414
+  },
+  "f1-n500-s10.s13.npz": {
+   "iters": 588,
+   "legalized": 0,
+   "positives": 35,
+   "routed": 294,
+   "sha256": "a6561dbc3990ebd0c236697f90142833c258dc730e9a773a9ea69962d091575e",
+   "tail_positives": 28,
+   "valid": true,
+   "wall": 49.26
+  },
+  "f1-n500-s10.s14.npz": {
+   "iters": 561,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 294,
+   "sha256": "7bf2e8fae1cb95a9f9c0b3d9cd44cada7df8e2201dc1e5d28c993349ca84ce86",
+   "tail_positives": 36,
+   "valid": true,
+   "wall": 49.349
+  },
+  "f1-n500-s10.s15.npz": {
+   "iters": 600,
+   "legalized": 0,
+   "positives": 35,
+   "routed": 295,
+   "sha256": "c21f873a48a011e168201f81381bbe640cb83c9c4c5aaa5f66f7b3d82f28a5f4",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 49.227
+  },
+  "f1-n500-s10.s16.npz": {
+   "iters": 556,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 295,
+   "sha256": "262b04f787c6fc6c7edbe6497e4e2a76b5bbbc9f2f56519139e497d0c62ba9ac",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 49.375
+  },
+  "f1-n500-s10.s17.npz": {
+   "iters": 552,
+   "legalized": 0,
+   "positives": 33,
+   "routed": 294,
+   "sha256": "65bdf7fcc35995e2cfbab8bc15170ed971db2cf94cd56e9ef9d9ca58c48535b5",
+   "tail_positives": 19,
+   "valid": true,
+   "wall": 49.374
+  },
+  "f1-n500-s10.s18.npz": {
+   "iters": 530,
+   "legalized": 0,
+   "positives": 40,
+   "routed": 293,
+   "sha256": "471db04f3d7ab022c63d6556805f418f2f7c8a98057a92eade950d9733779a88",
+   "tail_positives": 39,
+   "valid": true,
+   "wall": 49.296
+  },
+  "f1-n500-s10.s19.npz": {
+   "iters": 628,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 297,
+   "sha256": "1337f395351c9922b8e96b8721bc707fa356feab29cfa51ed65be008e090e2b8",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 48.899
+  },
+  "f1-n500-s10.s20.npz": {
+   "iters": 567,
+   "legalized": 0,
+   "positives": 45,
+   "routed": 295,
+   "sha256": "da6698f65c00d0eca98bf38cb7d0127e953fa37cbf89ab99946a524475beeadf",
+   "tail_positives": 41,
+   "valid": true,
+   "wall": 49.077
+  },
+  "f1-n500-s10.s21.npz": {
+   "iters": 585,
+   "legalized": 0,
+   "positives": 38,
+   "routed": 297,
+   "sha256": "0848365fc92e20d72b245777759f401cddecb03e9fc17289b8b2b34ee7a090de",
+   "tail_positives": 38,
+   "valid": true,
+   "wall": 49.536
+  },
+  "f1-n500-s10.s22.npz": {
+   "iters": 553,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 294,
+   "sha256": "d79abe1786af21755019e3583576348bc1b7a6e11857170a7635909ae023d9e9",
+   "tail_positives": 35,
+   "valid": true,
+   "wall": 49.297
+  },
+  "f1-n500-s10.s23.npz": {
+   "iters": 598,
+   "legalized": 0,
+   "positives": 35,
+   "routed": 296,
+   "sha256": "ac32128c3edf12ab41fd2dc588637c060f2688b325448fd76aba49a35f941f92",
+   "tail_positives": 32,
+   "valid": true,
+   "wall": 49.48
+  },
+  "f1-n500-s10.s24.npz": {
+   "iters": 538,
+   "legalized": 0,
+   "positives": 35,
+   "routed": 294,
+   "sha256": "0ba87cbae4387b5ef83e4fe19887c7237629bba5ee71c8e67ef638484d717f3e",
+   "tail_positives": 35,
+   "valid": true,
+   "wall": 48.726
+  },
+  "f1-n500-s10.s25.npz": {
+   "iters": 519,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 295,
+   "sha256": "7b2f6f2d7a06121ee66472ba0f87eba4717be056c2b2a9f27a62ebde62f05240",
+   "tail_positives": 37,
+   "valid": true,
+   "wall": 48.856
+  },
+  "f1-n500-s10.s26.npz": {
+   "iters": 621,
+   "legalized": 0,
+   "positives": 38,
+   "routed": 297,
+   "sha256": "e2d8acf5f4cb49ad2fb639f70694351c405a0e913881e29b31345472399e4bd2",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 48.88
+  },
+  "f1-n500-s10.s27.npz": {
+   "iters": 627,
+   "legalized": 0,
+   "positives": 34,
+   "routed": 295,
+   "sha256": "1022fbc854bc79e049c34f50bda60453fcb1fb6949dd9f5df97088884660358c",
+   "tail_positives": 23,
+   "valid": true,
+   "wall": 48.886
+  },
+  "f1-n500-s10.s28.npz": {
+   "iters": 619,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 296,
+   "sha256": "8f99dc46589285d32e9e9ab0386743e0a326cd06f6309dd35bb9b5e4cbd2674d",
+   "tail_positives": 19,
+   "valid": true,
+   "wall": 49.535
+  },
+  "f1-n500-s10.s29.npz": {
+   "iters": 623,
+   "legalized": 0,
+   "positives": 38,
+   "routed": 295,
+   "sha256": "1c38a4fb77cbb44ce0ad7a6b37398c771dfb8a1cf3c5ecb8aa4c3d96d47cf963",
+   "tail_positives": 34,
+   "valid": true,
+   "wall": 48.73
+  },
+  "f1-n500-s10.s30.npz": {
+   "iters": 615,
+   "legalized": 0,
+   "positives": 34,
+   "routed": 296,
+   "sha256": "a41221e7387a2f60d8a50640b74a060dcda101ba64ed99bd9feb7b60746809dc",
+   "tail_positives": 34,
+   "valid": true,
+   "wall": 49.166
+  },
+  "f1-n500-s10.s31.npz": {
+   "iters": 564,
+   "legalized": 0,
+   "positives": 36,
+   "routed": 296,
+   "sha256": "7d860f2442c4d235eebeab28d2cfcf7faac4987ba772e49d6420e67a06637cba",
+   "tail_positives": 31,
+   "valid": true,
+   "wall": 49.086
+  },
+  "f1-n500-s10.s32.npz": {
+   "iters": 586,
+   "legalized": 0,
+   "positives": 34,
+   "routed": 294,
+   "sha256": "2307b2b0a753d6b8c65d970d33e8c1628fb05867f8298b5bc765ffdb04604d92",
+   "tail_positives": 34,
+   "valid": true,
+   "wall": 48.639
+  },
+  "f1-n500-s10.s33.npz": {
+   "iters": 586,
+   "legalized": 0,
+   "positives": 40,
+   "routed": 295,
+   "sha256": "da275bb98e06e6cbdfe4555b8a5c988128bc3f151f2d8bec28e3d66a88d2579e",
+   "tail_positives": 32,
+   "valid": true,
+   "wall": 49.659
+  },
+  "f1-n500-s10.s34.npz": {
+   "iters": 560,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 294,
+   "sha256": "b2f2cc668a6b0040203cf14e0a17858744e3bc8c952e7d255f1248f011b2d047",
+   "tail_positives": 37,
+   "valid": true,
+   "wall": 49.025
+  },
+  "f1-n500-s9.s11.npz": {
+   "iters": 571,
+   "legalized": 0,
+   "positives": 36,
+   "routed": 308,
+   "sha256": "533503d7ee086d80ef708c4661b247c1e97d691ad4fac740763e82f2c98d2da5",
+   "tail_positives": 36,
+   "valid": true,
+   "wall": 48.791
+  },
+  "f1-n500-s9.s12.npz": {
+   "iters": 617,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 312,
+   "sha256": "26bc2c007d82a27ed60d524a15d982966c16e527b164e9605dd1fbf9e3d2173e",
+   "tail_positives": 36,
+   "valid": true,
+   "wall": 48.614
+  },
+  "f1-n500-s9.s13.npz": {
+   "iters": 604,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 309,
+   "sha256": "6ab4a3d69fe4554e51ea33fb48037629ff9ee1e653a19049c47884a5fedf1648",
+   "tail_positives": 35,
+   "valid": true,
+   "wall": 48.765
+  },
+  "f1-n500-s9.s14.npz": {
+   "iters": 549,
+   "legalized": 0,
+   "positives": 31,
+   "routed": 309,
+   "sha256": "367b981cd48f820a9fec73229b534847d02e60a53d04113d7cc3fb3f11e41e5b",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 49.047
+  },
+  "f1-n500-s9.s15.npz": {
+   "iters": 555,
+   "legalized": 0,
+   "positives": 32,
+   "routed": 309,
+   "sha256": "8185f24024aa306510710302e7757e2be603825a6b4f28541654d7b592851844",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 48.823
+  },
+  "f1-n500-s9.s16.npz": {
+   "iters": 592,
+   "legalized": 0,
+   "positives": 42,
+   "routed": 311,
+   "sha256": "b490ddcd2414a11d02e90121bb73d27191ef1462e9a7d8b47996cd3558c708df",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 48.529
+  },
+  "f1-n500-s9.s17.npz": {
+   "iters": 538,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 308,
+   "sha256": "42c6aa14a2cf9bc4f9276c16afc4bd1fed011ccdac172ea0c9137a3c62553533",
+   "tail_positives": 36,
+   "valid": true,
+   "wall": 48.709
+  },
+  "f1-n500-s9.s18.npz": {
+   "iters": 569,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 310,
+   "sha256": "6689d144ee89f7fb7a251bdced3eb2298d044a88675b96fb76585ad83e8946c1",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 48.999
+  },
+  "f1-n500-s9.s19.npz": {
+   "iters": 556,
+   "legalized": 0,
+   "positives": 34,
+   "routed": 310,
+   "sha256": "21119d991b0a07ea6e23ad9138258064224c3b5f2b27b2f3b7ad61f7306963fd",
+   "tail_positives": 31,
+   "valid": true,
+   "wall": 49.016
+  },
+  "f1-n500-s9.s20.npz": {
+   "iters": 568,
+   "legalized": 0,
+   "positives": 35,
+   "routed": 309,
+   "sha256": "ae4700ee2516c0882b1d91b5af502e600692ad91446ce022e280f1e92c0a046a",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 48.757
+  },
+  "f1-n500-s9.s21.npz": {
+   "iters": 622,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 310,
+   "sha256": "9e001a2d1fe2858533a3016e6125a8c28a4de8a6bd466f246685a32a6e46961b",
+   "tail_positives": 20,
+   "valid": true,
+   "wall": 48.777
+  },
+  "f1-n500-s9.s22.npz": {
+   "iters": 552,
+   "legalized": 0,
+   "positives": 32,
+   "routed": 310,
+   "sha256": "e97cd9a9f2dd49dbd7754d4d27716dffcb5eb4b4ea73816bd5fec09654d803ef",
+   "tail_positives": 31,
+   "valid": true,
+   "wall": 48.601
+  },
+  "f1-n500-s9.s23.npz": {
+   "iters": 592,
+   "legalized": 0,
+   "positives": 33,
+   "routed": 310,
+   "sha256": "9c67779ee52880e44ac87ea8f6e917df003557e8a3ca50937c0bf5c32b8469dd",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 48.636
+  },
+  "f1-n500-s9.s24.npz": {
+   "iters": 590,
+   "legalized": 0,
+   "positives": 36,
+   "routed": 311,
+   "sha256": "5994642f4c3471326842eaaa528fa514e0910c11a0db6bfceb56857d9f724d03",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 48.992
+  },
+  "f1-n500-s9.s25.npz": {
+   "iters": 611,
+   "legalized": 0,
+   "positives": 35,
+   "routed": 311,
+   "sha256": "2ea24062ad4d9aacfb990c977d46af00c017369d466d0b65f6f8309241ca9e81",
+   "tail_positives": 21,
+   "valid": true,
+   "wall": 48.547
+  },
+  "f1-n500-s9.s26.npz": {
+   "iters": 594,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 311,
+   "sha256": "f7b21d13380ff523267e73a6deab427faba7ba0057c78b9c6dca6b997cdc98d9",
+   "tail_positives": 39,
+   "valid": true,
+   "wall": 49.066
+  },
+  "f1-n500-s9.s27.npz": {
+   "iters": 551,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 309,
+   "sha256": "d33270ff3b33fd022f4efee941ef3cfcd777343ccd19019dee0a79a09e4045c4",
+   "tail_positives": 34,
+   "valid": true,
+   "wall": 48.992
+  },
+  "f1-n500-s9.s28.npz": {
+   "iters": 595,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 311,
+   "sha256": "fc373dcbd48876e6829c5ace823d93f1da294c025366c65b08d01ea341ec2318",
+   "tail_positives": 37,
+   "valid": true,
+   "wall": 48.979
+  },
+  "f1-n500-s9.s29.npz": {
+   "iters": 600,
+   "legalized": 0,
+   "positives": 34,
+   "routed": 311,
+   "sha256": "d8b0ed5aa02bafb8b4d872c0baddbad4a895b118cf0df9275a65450fb32b03ec",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 48.572
+  },
+  "f1-n500-s9.s30.npz": {
+   "iters": 573,
+   "legalized": 0,
+   "positives": 38,
+   "routed": 307,
+   "sha256": "a430eb030e12976e8c7317df0a395840284cd7d25e57c4b3704d2bf37297b4f3",
+   "tail_positives": 36,
+   "valid": true,
+   "wall": 49.343
+  },
+  "f1-n500-s9.s31.npz": {
+   "iters": 536,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 311,
+   "sha256": "53ec47041077d8ef825a69b83694890d209696517f89545028f146f747133c03",
+   "tail_positives": 37,
+   "valid": true,
+   "wall": 49.013
+  },
+  "f1-n500-s9.s32.npz": {
+   "iters": 577,
+   "legalized": 0,
+   "positives": 39,
+   "routed": 309,
+   "sha256": "047789f541fdb8c683cd8beaa03912bb988b4601b46dd3abc2e974218c4b99b4",
+   "tail_positives": 29,
+   "valid": true,
+   "wall": 48.669
+  },
+  "f1-n500-s9.s33.npz": {
+   "iters": 562,
+   "legalized": 0,
+   "positives": 37,
+   "routed": 310,
+   "sha256": "76b14c94eb70929e9c697d5a376ba47faeb61c95548b11cf7009c6debca2ee93",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 48.631
+  },
+  "f1-n500-s9.s34.npz": {
+   "iters": 597,
+   "legalized": 0,
+   "positives": 36,
+   "routed": 307,
+   "sha256": "61c3bfada6549ef5aced960a4c21884ec82e02a874fa9b3a6e656d82550068ad",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 48.722
+  },
+  "f3-n500-s10.s11.npz": {
+   "iters": 450,
+   "legalized": 0,
+   "positives": 28,
+   "routed": 320,
+   "sha256": "a658c9b3887c20cbc3c8bee76f13db5da6e4570d16e4f5fd0760ae268e4977b6",
+   "tail_positives": 28,
+   "valid": true,
+   "wall": 50.559
+  },
+  "f3-n500-s10.s12.npz": {
+   "iters": 458,
+   "legalized": 0,
+   "positives": 21,
+   "routed": 317,
+   "sha256": "c1efad0bf8f66eec32230c0b38563dcb0b533e40e94f592271fc534e1b790485",
+   "tail_positives": 21,
+   "valid": true,
+   "wall": 50.364
+  },
+  "f3-n500-s10.s13.npz": {
+   "iters": 480,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 318,
+   "sha256": "e0eeb83eee5dd90bf73092d1e5e0076d51cafbcb6d401751e00396e611679e48",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.543
+  },
+  "f3-n500-s10.s14.npz": {
+   "iters": 510,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 317,
+   "sha256": "cc8c891be6dab63a873e9da5062d0014648008fe424805701a10663f73b3ea59",
+   "tail_positives": 22,
+   "valid": true,
+   "wall": 50.347
+  },
+  "f3-n500-s10.s15.npz": {
+   "iters": 500,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 320,
+   "sha256": "f2d8b4a0e6a96395576b4847dccddf5677f8aecb940bb8bd9f1f988d12699a7e",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.492
+  },
+  "f3-n500-s10.s16.npz": {
+   "iters": 470,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 317,
+   "sha256": "a9adda2d2c4d09b3236b52c7b354cf1a052499f52c825abb482b27ac554ec19f",
+   "tail_positives": 22,
+   "valid": true,
+   "wall": 50.838
+  },
+  "f3-n500-s10.s17.npz": {
+   "iters": 462,
+   "legalized": 0,
+   "positives": 23,
+   "routed": 319,
+   "sha256": "59567fedc8c05cb41e4d7f6c8c4a5e6d6680d828e9cfcbc16ff2cc3b03fd800c",
+   "tail_positives": 23,
+   "valid": true,
+   "wall": 50.247
+  },
+  "f3-n500-s10.s18.npz": {
+   "iters": 488,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 320,
+   "sha256": "7fb666238988335cc5e43e8c8f825f710cf9143fc6cd85aebf400091bc6556f0",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.316
+  },
+  "f3-n500-s10.s19.npz": {
+   "iters": 515,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 320,
+   "sha256": "8a583022ac90bb135eca3121370988e2a851fea5782a3b1adeda37d7fb41efe6",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.252
+  },
+  "f3-n500-s10.s20.npz": {
+   "iters": 502,
+   "legalized": 0,
+   "positives": 25,
+   "routed": 320,
+   "sha256": "1726a297f3b95005bb9bddf294eacf89119af6abfcc33b698f2a508c13043141",
+   "tail_positives": 25,
+   "valid": true,
+   "wall": 50.377
+  },
+  "f3-n500-s10.s21.npz": {
+   "iters": 492,
+   "legalized": 0,
+   "positives": 26,
+   "routed": 319,
+   "sha256": "a06735151c02ec9801f591c793dc1a7bb91a0ae53298d351a890163685fd5cfc",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 50.23
+  },
+  "f3-n500-s10.s22.npz": {
+   "iters": 494,
+   "legalized": 0,
+   "positives": 26,
+   "routed": 319,
+   "sha256": "2e2a306749f1ce10f9ea6adbf08933385e8f61af0b24fac27d479be3596c8df5",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 50.408
+  },
+  "f3-n500-s10.s23.npz": {
+   "iters": 472,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 320,
+   "sha256": "278a74306f65857ef4297d3005cbabca9f45f974a20a94a3d04aa801e3b209fd",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.539
+  },
+  "f3-n500-s10.s24.npz": {
+   "iters": 462,
+   "legalized": 0,
+   "positives": 23,
+   "routed": 319,
+   "sha256": "8a6ed6524e24ea3b261bc1a4d6c6f72e57984a41c018ce0d1ba09f027336e749",
+   "tail_positives": 23,
+   "valid": true,
+   "wall": 50.55
+  },
+  "f3-n500-s10.s25.npz": {
+   "iters": 484,
+   "legalized": 0,
+   "positives": 26,
+   "routed": 320,
+   "sha256": "2a4f00bb6366e15f05792a9be307ed3dd2e5a067fb8a32ad7a02ee525af7a635",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 50.269
+  },
+  "f3-n500-s10.s26.npz": {
+   "iters": 456,
+   "legalized": 0,
+   "positives": 33,
+   "routed": 322,
+   "sha256": "3092c78c0509086ba1366594902531f8d34efee34de1cff03166e53e1cbf1061",
+   "tail_positives": 33,
+   "valid": true,
+   "wall": 50.168
+  },
+  "f3-n500-s10.s27.npz": {
+   "iters": 505,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 318,
+   "sha256": "1d121953cdc171c35149e8327fc89b20982080adfb03409b4541f96d4fe17457",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.349
+  },
+  "f3-n500-s10.s28.npz": {
+   "iters": 457,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 316,
+   "sha256": "2e7f14d4b4a380fc772ef9935224b50d70469ece662237efe2bd5d3ad2f224f0",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.492
+  },
+  "f3-n500-s10.s29.npz": {
+   "iters": 450,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 318,
+   "sha256": "27fdcb02695ed6a7c3354dfe6b705e15b07078248a83d9bf12b39c87edd91bcd",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.587
+  },
+  "f3-n500-s10.s30.npz": {
+   "iters": 431,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 318,
+   "sha256": "d06284e1730c22c434928c5f4322d4c1f1099322d87ebdd900a6753df9a194c9",
+   "tail_positives": 22,
+   "valid": true,
+   "wall": 50.648
+  },
+  "f3-n500-s10.s31.npz": {
+   "iters": 438,
+   "legalized": 0,
+   "positives": 23,
+   "routed": 319,
+   "sha256": "bf8fd037e3fa764c9a0b0dbf7bbf8bfac5e5160af48d92a9f680d847115c3c1f",
+   "tail_positives": 23,
+   "valid": true,
+   "wall": 50.572
+  },
+  "f3-n500-s10.s32.npz": {
+   "iters": 463,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 320,
+   "sha256": "3dc2aaff2f22d8d551ad4221bb708b5971ad88220367fdff678f7fa7b63cd8e8",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.433
+  },
+  "f3-n500-s10.s33.npz": {
+   "iters": 469,
+   "legalized": 0,
+   "positives": 25,
+   "routed": 320,
+   "sha256": "1c34e9b6896023896faa22bf47b260ee2015c27a9a1da07b89fc307b1ebb48b4",
+   "tail_positives": 25,
+   "valid": true,
+   "wall": 50.56
+  },
+  "f3-n500-s10.s34.npz": {
+   "iters": 486,
+   "legalized": 0,
+   "positives": 23,
+   "routed": 319,
+   "sha256": "e17a1f4cfa6a24467ce20fe124b1a94075efd1551c568a20b658d1c73acbb551",
+   "tail_positives": 23,
+   "valid": true,
+   "wall": 50.606
+  },
+  "f3-n500-s9.s11.npz": {
+   "iters": 440,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 325,
+   "sha256": "217aa6e71815fe62e0d9d0c9d42a5e9e6b62c5695b68ce41971d6fe72d1c6645",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.541
+  },
+  "f3-n500-s9.s12.npz": {
+   "iters": 506,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 324,
+   "sha256": "50b578eb33a11795428b45120fd7b19561a4d5cb58329e4f559e8cbf833b4ecc",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.839
+  },
+  "f3-n500-s9.s13.npz": {
+   "iters": 442,
+   "legalized": 0,
+   "positives": 28,
+   "routed": 326,
+   "sha256": "30e2d24218f0f5e8c11dc4770ed5fb8a1e0ab5e746ea4929983b412b8ded3428",
+   "tail_positives": 28,
+   "valid": true,
+   "wall": 50.128
+  },
+  "f3-n500-s9.s14.npz": {
+   "iters": 487,
+   "legalized": 0,
+   "positives": 31,
+   "routed": 327,
+   "sha256": "d56e44475a27c0d6ba95d7b301267523c8aea276ecb9c3f37e1286c527e51515",
+   "tail_positives": 31,
+   "valid": true,
+   "wall": 50.306
+  },
+  "f3-n500-s9.s15.npz": {
+   "iters": 433,
+   "legalized": 0,
+   "positives": 31,
+   "routed": 325,
+   "sha256": "f12f6a9daf3ea33ab9bb55de2e3c9a0c7497adc3677ca47404595597fab44f8b",
+   "tail_positives": 28,
+   "valid": true,
+   "wall": 50.936
+  },
+  "f3-n500-s9.s16.npz": {
+   "iters": 475,
+   "legalized": 0,
+   "positives": 33,
+   "routed": 326,
+   "sha256": "b50d580e74bc63e59ec8ca8ca39952624aaaf3f2433da451e1fc2c419c60a5ee",
+   "tail_positives": 33,
+   "valid": true,
+   "wall": 50.44
+  },
+  "f3-n500-s9.s17.npz": {
+   "iters": 449,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 326,
+   "sha256": "5e65139a3fd865cb12319af09fa3aaa11e1d007505245a73af0a258a0d31c861",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.792
+  },
+  "f3-n500-s9.s18.npz": {
+   "iters": 448,
+   "legalized": 0,
+   "positives": 25,
+   "routed": 323,
+   "sha256": "e0469166558af648244c82954329b368f62b6bcbc005625e9fd52d5823262e87",
+   "tail_positives": 25,
+   "valid": true,
+   "wall": 50.3
+  },
+  "f3-n500-s9.s19.npz": {
+   "iters": 402,
+   "legalized": 0,
+   "positives": 30,
+   "routed": 328,
+   "sha256": "5624c8c947838a58edbdbe08c9fbaab8cf34ad04d5b062276fc60bda63e42bb7",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 50.603
+  },
+  "f3-n500-s9.s20.npz": {
+   "iters": 442,
+   "legalized": 0,
+   "positives": 30,
+   "routed": 325,
+   "sha256": "86042c3289f31b9745f783d7362fa9251cfc58c13c9acb3c3038de7575e66862",
+   "tail_positives": 30,
+   "valid": true,
+   "wall": 50.994
+  },
+  "f3-n500-s9.s21.npz": {
+   "iters": 434,
+   "legalized": 0,
+   "positives": 24,
+   "routed": 325,
+   "sha256": "943282524bf43192e994eb0cfdcd92a170b3ff371d25790340795d04ff3ed49e",
+   "tail_positives": 24,
+   "valid": true,
+   "wall": 50.131
+  },
+  "f3-n500-s9.s22.npz": {
+   "iters": 514,
+   "legalized": 0,
+   "positives": 29,
+   "routed": 327,
+   "sha256": "95e4bad3dc570399bdd6e6123989a409639306d50c712af00827930a8166d14d",
+   "tail_positives": 29,
+   "valid": true,
+   "wall": 50.204
+  },
+  "f3-n500-s9.s23.npz": {
+   "iters": 475,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 324,
+   "sha256": "86eb9d2162d8abe5865c492802dd472e175c6d4da64cf8d3180abdb5bf7df919",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.533
+  },
+  "f3-n500-s9.s24.npz": {
+   "iters": 485,
+   "legalized": 0,
+   "positives": 30,
+   "routed": 325,
+   "sha256": "ffc1b334e15b7173744d923d3fec5a58f95875aa2ae597a1689db1f4ededba88",
+   "tail_positives": 25,
+   "valid": true,
+   "wall": 50.009
+  },
+  "f3-n500-s9.s25.npz": {
+   "iters": 441,
+   "legalized": 0,
+   "positives": 28,
+   "routed": 324,
+   "sha256": "d6c5244680ddc0b91f2344b8fad38959d1692d4832e98e2cbaf3ab7192a4934c",
+   "tail_positives": 26,
+   "valid": true,
+   "wall": 50.207
+  },
+  "f3-n500-s9.s26.npz": {
+   "iters": 449,
+   "legalized": 0,
+   "positives": 29,
+   "routed": 325,
+   "sha256": "9584fab336e2cc96d56da2677393337ab5d1828f0df69814a9e5888b9274eadb",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.13
+  },
+  "f3-n500-s9.s27.npz": {
+   "iters": 519,
+   "legalized": 0,
+   "positives": 34,
+   "routed": 325,
+   "sha256": "9274b9d3ce75befe295998241a452c7134e88dd0a634c226c8f052f10abb7a0a",
+   "tail_positives": 34,
+   "valid": true,
+   "wall": 50.029
+  },
+  "f3-n500-s9.s28.npz": {
+   "iters": 451,
+   "legalized": 0,
+   "positives": 32,
+   "routed": 326,
+   "sha256": "eae4675934b8bb555417c109bc05904131b701c60680feffd5023ace1477e721",
+   "tail_positives": 32,
+   "valid": true,
+   "wall": 50.728
+  },
+  "f3-n500-s9.s29.npz": {
+   "iters": 501,
+   "legalized": 0,
+   "positives": 27,
+   "routed": 325,
+   "sha256": "d231dc8f1278790d3bc99ed5adef4c548a128a142e7564e5a2a2faf47a9897c5",
+   "tail_positives": 27,
+   "valid": true,
+   "wall": 50.66
+  },
+  "f3-n500-s9.s30.npz": {
+   "iters": 450,
+   "legalized": 0,
+   "positives": 28,
+   "routed": 324,
+   "sha256": "8a6e9b41d8894deb8e1cbe467138f42fc5e429736fa3fe952853588989b9d3b8",
+   "tail_positives": 28,
+   "valid": true,
+   "wall": 50.704
+  },
+  "f3-n500-s9.s31.npz": {
+   "iters": 469,
+   "legalized": 0,
+   "positives": 28,
+   "routed": 326,
+   "sha256": "3d6f74bf3ca97698152ac93fada4c960ad18e71b1c1f9ac1bb4539de41858c54",
+   "tail_positives": 28,
+   "valid": true,
+   "wall": 50.825
+  },
+  "f3-n500-s9.s32.npz": {
+   "iters": 465,
+   "legalized": 0,
+   "positives": 32,
+   "routed": 325,
+   "sha256": "5dfabc6c3d0f6958102c99d61bb23c21164eb7385717b3ee161338c8d549b776",
+   "tail_positives": 32,
+   "valid": true,
+   "wall": 50.534
+  },
+  "f3-n500-s9.s33.npz": {
+   "iters": 503,
+   "legalized": 0,
+   "positives": 25,
+   "routed": 322,
+   "sha256": "b01cbd98e71c4934857056a9a3c971af95abcd259bf7db3e2970a1477c19b332",
+   "tail_positives": 25,
+   "valid": true,
+   "wall": 50.281
+  },
+  "f3-n500-s9.s34.npz": {
+   "iters": 468,
+   "legalized": 0,
+   "positives": 33,
+   "routed": 325,
+   "sha256": "4bd93f227964f18f6bba1269ed496ebef04c2d4fbedc204001b5bb2139f87c7a",
+   "tail_positives": 33,
+   "valid": true,
+   "wall": 50.217
+  },
+  "f5-n500-s10.s11.npz": {
+   "iters": 1090,
+   "legalized": 0,
+   "positives": 14,
+   "routed": 289,
+   "sha256": "6d3500cf168c8ccde72aa3e5efd44ec5e868136dc2bcca71fdcf3d23ff3df06d",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.662
+  },
+  "f5-n500-s10.s12.npz": {
+   "iters": 1151,
+   "legalized": 0,
+   "positives": 15,
+   "routed": 289,
+   "sha256": "619dfb5179d7f467cb50234c1e42b4dab3b09213c8b715135f041558584d7b9f",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.221
+  },
+  "f5-n500-s10.s13.npz": {
+   "iters": 1142,
+   "legalized": 0,
+   "positives": 18,
+   "routed": 292,
+   "sha256": "953fe9691186cd3ae787c7f6ffd1cbeef2801d7aaa4229fd00d505a1e58e54a0",
+   "tail_positives": 11,
+   "valid": true,
+   "wall": 52.581
+  },
+  "f5-n500-s10.s14.npz": {
+   "iters": 1189,
+   "legalized": 0,
+   "positives": 15,
+   "routed": 290,
+   "sha256": "f03b73fdb51631640e671a8b26ca96c78baa4556ca8dbd7be8071ee1bded3dcd",
+   "tail_positives": 5,
+   "valid": true,
+   "wall": 52.448
+  },
+  "f5-n500-s10.s15.npz": {
+   "iters": 1139,
+   "legalized": 0,
+   "positives": 17,
+   "routed": 292,
+   "sha256": "2c070f70c3d9a99a384cc99f294fdffa38b1fa271695bac95625aaa2e055d745",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.239
+  },
+  "f5-n500-s10.s16.npz": {
+   "iters": 1165,
+   "legalized": 0,
+   "positives": 15,
+   "routed": 291,
+   "sha256": "138e74ef73f68a8e4d17ee438d543a4dbcb16eb3e6974aaaf788e6030e2466ea",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.106
+  },
+  "f5-n500-s10.s17.npz": {
+   "iters": 1214,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 291,
+   "sha256": "d056a9ee7e483c5c9db4b1e13863085a821be76d6283665e7ea8079e8bd081d1",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.342
+  },
+  "f5-n500-s10.s18.npz": {
+   "iters": 1194,
+   "legalized": 0,
+   "positives": 13,
+   "routed": 287,
+   "sha256": "bc4d61ccf000bae3eba5785d6afc2687e798284c0cf15549551322e952981ccf",
+   "tail_positives": 6,
+   "valid": true,
+   "wall": 51.98
+  },
+  "f5-n500-s10.s19.npz": {
+   "iters": 1125,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 290,
+   "sha256": "ad157c6254ecb8249e04917b8182160b6df10795267a21457316b863dea32e78",
+   "tail_positives": 10,
+   "valid": true,
+   "wall": 52.201
+  },
+  "f5-n500-s10.s20.npz": {
+   "iters": 1222,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 291,
+   "sha256": "06b8284b0552ac367ab651c8a351c351b5a9442e8694dc88038f9c37946c2ed4",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 51.9
+  },
+  "f5-n500-s10.s21.npz": {
+   "iters": 1153,
+   "legalized": 0,
+   "positives": 15,
+   "routed": 289,
+   "sha256": "ab15963090fbd9004e9dd735279b56d37e1130d93b5126d702d3a86335a6099c",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.294
+  },
+  "f5-n500-s10.s22.npz": {
+   "iters": 1137,
+   "legalized": 0,
+   "positives": 15,
+   "routed": 290,
+   "sha256": "ae85ccd295404ec62c6394f0f1a04d9c22ae6ccfb80801fce2cb28c682b3ceb9",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.403
+  },
+  "f5-n500-s10.s23.npz": {
+   "iters": 1123,
+   "legalized": 0,
+   "positives": 12,
+   "routed": 287,
+   "sha256": "67ab4cb965a896b75d8c5de803d493e87df4bb3eb9067171a528281399bda5c5",
+   "tail_positives": 6,
+   "valid": true,
+   "wall": 52.71
+  },
+  "f5-n500-s10.s24.npz": {
+   "iters": 1141,
+   "legalized": 0,
+   "positives": 13,
+   "routed": 289,
+   "sha256": "58dc31dd3be55f88690e3610866e2fb6f8ad34f79abaf1e9187288a630f26d07",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 51.994
+  },
+  "f5-n500-s10.s25.npz": {
+   "iters": 1106,
+   "legalized": 0,
+   "positives": 14,
+   "routed": 289,
+   "sha256": "b514be9dd02436e15aa2da29238f4e7a09c4eb6dba3dfae69760734ddc092c70",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.318
+  },
+  "f5-n500-s10.s26.npz": {
+   "iters": 1111,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 291,
+   "sha256": "704d457a2adbc67e966ed43cd11d42d0c2fd0bf7dc16cda05eb8710cc148189d",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.204
+  },
+  "f5-n500-s10.s27.npz": {
+   "iters": 1134,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 291,
+   "sha256": "002ba773f75be15e1ec68fbb5380751e326c0c8a0ed7cb04235a5034a88744c7",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.031
+  },
+  "f5-n500-s10.s28.npz": {
+   "iters": 1121,
+   "legalized": 0,
+   "positives": 17,
+   "routed": 291,
+   "sha256": "51086fdfc63fb5e121118a45f3386553e89b0ae27c077b45dd99a6fcced40f7d",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.349
+  },
+  "f5-n500-s10.s29.npz": {
+   "iters": 1104,
+   "legalized": 0,
+   "positives": 13,
+   "routed": 287,
+   "sha256": "38927344cd72b4f940021ebf3968014c75be3a5610d7c2b51de9aebe880a72cf",
+   "tail_positives": 6,
+   "valid": true,
+   "wall": 52.083
+  },
+  "f5-n500-s10.s30.npz": {
+   "iters": 1117,
+   "legalized": 0,
+   "positives": 12,
+   "routed": 286,
+   "sha256": "f1a369dd323384c353fccb92fdfd5be42fa7cd7cb7b05404a1c62cfacbf6bd24",
+   "tail_positives": 6,
+   "valid": true,
+   "wall": 52.561
+  },
+  "f5-n500-s10.s31.npz": {
+   "iters": 1057,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 290,
+   "sha256": "08825062f2ccfe4e0d30f290657bd2bd725e78763af5e45cc7f63db0b2281eb1",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.377
+  },
+  "f5-n500-s10.s32.npz": {
+   "iters": 1108,
+   "legalized": 0,
+   "positives": 15,
+   "routed": 291,
+   "sha256": "ef920558b716ad737f6884032713db56d29da99c4541683433c556a4658d3b58",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.546
+  },
+  "f5-n500-s10.s33.npz": {
+   "iters": 1153,
+   "legalized": 0,
+   "positives": 14,
+   "routed": 289,
+   "sha256": "0a1baf7835dcb940693456d84f8cdcb3d7a5c198461660dcf9972ede4ca2155d",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 51.886
+  },
+  "f5-n500-s10.s34.npz": {
+   "iters": 1129,
+   "legalized": 0,
+   "positives": 14,
+   "routed": 290,
+   "sha256": "ff049dbf467997de49f376929e4e531ed81cc8f54ae80111d34d8d3879449ceb",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.483
+  },
+  "f5-n500-s9.s11.npz": {
+   "iters": 1012,
+   "legalized": 0,
+   "positives": 21,
+   "routed": 288,
+   "sha256": "90cf44b6995b54d807439125cb57c989e0f35e3a719458657c067ddb4e95706b",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.209
+  },
+  "f5-n500-s9.s12.npz": {
+   "iters": 1155,
+   "legalized": 0,
+   "positives": 19,
+   "routed": 286,
+   "sha256": "14af5753238a4f1e8142a0eacb95721ecf79750e22fa6235ec30f4f4aa5304ae",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 51.985
+  },
+  "f5-n500-s9.s13.npz": {
+   "iters": 1056,
+   "legalized": 0,
+   "positives": 19,
+   "routed": 287,
+   "sha256": "485e3352fb29d768baf0fa13b41dea9e3eed93331a7a26e1c67fd3f135c82342",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.273
+  },
+  "f5-n500-s9.s14.npz": {
+   "iters": 1107,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 288,
+   "sha256": "4e64de767d0a8ce2eb2904ca854c39b587a5797ff1b264d88435cf862cc41b07",
+   "tail_positives": 11,
+   "valid": true,
+   "wall": 52.41
+  },
+  "f5-n500-s9.s15.npz": {
+   "iters": 1110,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 287,
+   "sha256": "8a984d519005a8f8e80e49621c79327225e627f2b6783ee02df8668b8d8cf172",
+   "tail_positives": 6,
+   "valid": true,
+   "wall": 52.213
+  },
+  "f5-n500-s9.s16.npz": {
+   "iters": 1055,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 288,
+   "sha256": "69b6525739d93f6510466b3138deace2e7e40918b3a83e3922dddad95476f0e9",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.105
+  },
+  "f5-n500-s9.s17.npz": {
+   "iters": 1123,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 289,
+   "sha256": "9b1700a70b69a44e7b02449e59e4916423b1cd44ab38c16ddb64b26a1544dd4a",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.254
+  },
+  "f5-n500-s9.s18.npz": {
+   "iters": 1058,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 288,
+   "sha256": "e532cb1b47e1c384e25cee2897c63ec3c143241c02a8d3a5a2b4cc74d89d590c",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 51.98
+  },
+  "f5-n500-s9.s19.npz": {
+   "iters": 1140,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 287,
+   "sha256": "d13f93293eea809955b5191fd1047bc504843a6099c2183a80dc4f49b842f2cc",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.119
+  },
+  "f5-n500-s9.s20.npz": {
+   "iters": 1088,
+   "legalized": 0,
+   "positives": 21,
+   "routed": 288,
+   "sha256": "8f6fa3b82c680dcf5648ace1e636213a5d61709772bdda3d15b11f84bab019bd",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 52.02
+  },
+  "f5-n500-s9.s21.npz": {
+   "iters": 1053,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 288,
+   "sha256": "18b649707778d78eaeb7f3da869138e9045aa6439b49adf42030aa2c08af596c",
+   "tail_positives": 10,
+   "valid": true,
+   "wall": 52.01
+  },
+  "f5-n500-s9.s22.npz": {
+   "iters": 1242,
+   "legalized": 0,
+   "positives": 19,
+   "routed": 287,
+   "sha256": "0190de79229b05278dc0ea85f8a5c1faaa4410c234ca0d7ad42714bcea0401c8",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 51.759
+  },
+  "f5-n500-s9.s23.npz": {
+   "iters": 1055,
+   "legalized": 0,
+   "positives": 16,
+   "routed": 284,
+   "sha256": "c761e81c2045600ace00135b2917ce8bbdf5a9637da333597a8c44bb65374450",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.062
+  },
+  "f5-n500-s9.s24.npz": {
+   "iters": 1055,
+   "legalized": 0,
+   "positives": 17,
+   "routed": 284,
+   "sha256": "68abd00c36cf153443312fa52eafc835f107fcfc13b7782e0857f1868e4aa0b4",
+   "tail_positives": 4,
+   "valid": true,
+   "wall": 51.906
+  },
+  "f5-n500-s9.s25.npz": {
+   "iters": 1053,
+   "legalized": 0,
+   "positives": 21,
+   "routed": 288,
+   "sha256": "83705fddf1c17b81b14da6a8d09417a1831d22cbf3ec748e277ed2f9c976a97a",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.368
+  },
+  "f5-n500-s9.s26.npz": {
+   "iters": 1097,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 288,
+   "sha256": "bf3652af8f0cc3ee9bbaed2ad96ce6e42896a70e2698ab6b067939ea952d9aa8",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.603
+  },
+  "f5-n500-s9.s27.npz": {
+   "iters": 1137,
+   "legalized": 0,
+   "positives": 19,
+   "routed": 287,
+   "sha256": "7e3c56dbe0963d4349ff92ebcb6823fe0b1a61462a1d9a6cd82b212e261e234a",
+   "tail_positives": 5,
+   "valid": true,
+   "wall": 52.007
+  },
+  "f5-n500-s9.s28.npz": {
+   "iters": 1074,
+   "legalized": 0,
+   "positives": 23,
+   "routed": 289,
+   "sha256": "79849f13a5ad72b715339a8afbc897be2339ba1b2483145267e2d1eff523d901",
+   "tail_positives": 8,
+   "valid": true,
+   "wall": 52.359
+  },
+  "f5-n500-s9.s29.npz": {
+   "iters": 1028,
+   "legalized": 0,
+   "positives": 23,
+   "routed": 290,
+   "sha256": "2433589cacf08160154a6f406e9d9d27c62054b44217402284ddd6bc411e7d8b",
+   "tail_positives": 13,
+   "valid": true,
+   "wall": 51.936
+  },
+  "f5-n500-s9.s30.npz": {
+   "iters": 1096,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 289,
+   "sha256": "6147fe572b6c54f16beed3c75015ec427ea7f58f060aa6fcbff2671b5f8f2a86",
+   "tail_positives": 11,
+   "valid": true,
+   "wall": 52.287
+  },
+  "f5-n500-s9.s31.npz": {
+   "iters": 985,
+   "legalized": 0,
+   "positives": 22,
+   "routed": 288,
+   "sha256": "747e56670d4f4056014599eee35728d6fde7f99d3c7bd50ff4bb8b90368877ac",
+   "tail_positives": 14,
+   "valid": true,
+   "wall": 52.201
+  },
+  "f5-n500-s9.s32.npz": {
+   "iters": 1099,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 289,
+   "sha256": "e0dca118c6bd795e7656cc12e52869ca6c482694b70daa25c78d2ed9abd6717a",
+   "tail_positives": 9,
+   "valid": true,
+   "wall": 51.93
+  },
+  "f5-n500-s9.s33.npz": {
+   "iters": 1136,
+   "legalized": 0,
+   "positives": 19,
+   "routed": 287,
+   "sha256": "3fbe43562ddd062091c61492be5e2e1cf10b98b34fa2585d143efdffbec633f6",
+   "tail_positives": 3,
+   "valid": true,
+   "wall": 52.137
+  },
+  "f5-n500-s9.s34.npz": {
+   "iters": 1104,
+   "legalized": 0,
+   "positives": 20,
+   "routed": 286,
+   "sha256": "b4da50669a5d68048574e7cb04965bf1a247119d32d55bb558bd9c5527ef00d2",
+   "tail_positives": 7,
+   "valid": true,
+   "wall": 52.134
+  }
+ },
+ "seeds": [
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "totals": {
+  "all_valid": true,
+  "iterations": 103781,
+  "max_legalized": 0,
+  "positives": 3896,
+  "runs": 144,
+  "tail_positives": 3142
+ }
+}

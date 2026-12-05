@@ -1,0 +1,2153 @@
+{
+ "format": "obrussa-scene",
+ "version": 1,
+ "kind": "er1",
+ "virtual": true,
+ "units": "mm",
+ "frame": "x aft->fwd, y stbd->port, z floor plates->deckhead; box = min corner 'at' + 'size'",
+ "pack": "marine.v1",
+ "assumptions": [
+  "Room 11.0 x 10.0 x 4.3 m (x, y, z), clear between wing tanks and from floor plates to deckhead, sized to the Damen ASD 3212 (beam 12.82 m, depth 5.35 m). Assumed.",
+  "Layout, seating heights, terminal positions and the cable list are the author's. Assumed.",
+  "Cable size per load is the author's choice; only OD and bend radius come from sources.",
+  "Tray corridors are ladder widths (600, 300, 200 mm) from the EAE range, 100 mm deep (50 mm rail plus one cable layer). Power tier centre 4000 mm, signal tier 3100 mm.",
+  "Rules are marine.v1 unchanged. It is stricter than the DNV guidance found: power/signal 500 mm (DNV-OS-D201 accepts 50 mm on a tray), support spacing 400 mm (DNV Table C3 350-450 mm, up to 3x on horizontal trays). A DNV-derived pack needs the user's decision.",
+  "Equipment with source null (the two drive-shaft boxes) has an assumed size.",
+  "MSB bay count (5 x 800 mm) and the charger on the forward bulkhead are the author's."
+ ],
+ "sources": {
+  "damen3212": {
+   "what": "Damen ASD Tug 3212 product sheet: 32.70 x 12.82 x 5.35 m, 2x Cat 3516C, 2x Cat C4.4 107 kVA",
+   "url": "https://medialibrary.damen.com/m/7e9a03d1101991f8/original/product-sheet-asd-tug-3212.pdf"
+  },
+  "cat3516c": {
+   "what": "Cat 3516C marine propulsion engine, LEHM0065-00: 3191.8 x 2283.8 x 2224.5 mm, 9600 kg",
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/LEHM0065-00"
+  },
+  "catc44": {
+   "what": "Cat C4.4 marine generator set 86 ekW / 107 kVA 50 Hz, LEHM5095-03: open 1589 x 724 x 1132 mm",
+   "url": "https://s7d2.scene7.com/is/content/Caterpillar/LEHM5095-03"
+  },
+  "ts8": {
+   "what": "Rittal TS 8806.500 enclosure: 800 W x 2000 H x 600 D mm",
+   "url": "https://www.rittal.com/com-en/products/PG0002SCHRANK1/PG0026SCHRANK1/PG0030SCHRANK1/PRO0033?variantId=8806500"
+  },
+  "azcue": {
+   "what": "Azcue CA self-priming centrifugal pumps, 2900 rpm catalogue (distributor-hosted)",
+   "url": "https://www.northridgepumps.com/upload/pdfs/Azcue-CA-Self-Priming-Centrifugal-Pump-English.pdf"
+  },
+  "sauer": {
+   "what": "Sauer Mistral WP22L 30 bar air compressor: 855 x 600 x 630 mm",
+   "url": "https://www.sauercompressors.com/applications/commercial-shipping/mistral-series"
+  },
+  "rfou": {
+   "what": "Prysmian/Draka NEK 606 catalogue, RFOU 0.6/1 kV and RFOU(c) 250 V outer diameters (distributor-hosted)",
+   "url": "https://www.powerandcables.com/wp-content/uploads/2017/02/Prysmian-Draka-Cables-BFOU-RFOU-NEK606-Offshore-Cables.pdf"
+  },
+  "dnv_bend": {
+   "what": "DNV Rules for Ships Pt.4 Ch.8 (July 2013) Sec.10 Table C1, bend radius per IEC 60092-352: braid-screened 6D, collective-tape screened 8D",
+   "url": "https://rules.dnv.com/docs/pdf/dnvpm/rulesship/2013-07/ts408.pdf"
+  },
+  "mib303": {
+   "what": "Alfa Laval MIB 303 separator, module version: 610 x 510 x 1020 mm, 68 kg, 700 W 230 V",
+   "url": "https://www.alfalaval.com/globalassets/documents/products/separation/centrifugal-separators/disc-stack-separators/mib300-emd00056en_lowres.pdf"
+  },
+  "tmt_hpu": {
+   "what": "TMT deck hydraulic power unit NSS-055, 22 kW: 1300 x 1000 x 1000 mm. Stand-in: no thruster maker publishes a steering unit, and on some Z-drives the steering pumps sit on the thruster (rental listing)",
+   "url": "https://www.tmtrov.com/subsea-tooling/deck-hydraulic-power-unit/"
+  },
+  "hotstart": {
+   "what": "Hotstart CSM 12 kW engine heater, 400 V 3-phase 17.8 A: 493 x 242 x 434 mm (12 kW for 75-100 L; 3516C is 78 L)",
+   "url": "https://www.hotstart.com/assets/Data-Sheets/Hotstart-Data-Sheet-CSM-Engine-Heater-EN.pdf"
+  },
+  "sili": {
+   "what": "SILI ZYGW0.2/0.4 hydrophore, 200 L, 2x 1.5 kW pumps: 1100 x 715 x 1450 mm (width = 325 + 390 printed)",
+   "url": "http://silipump.com/wp-content/uploads/2015/09/V-3-ZYG-hydrophore-unit-catalogueSILI-PUMP.pdf"
+  },
+  "cs500": {
+   "what": "Victor Marine CS500 oily water separator 0.5 m3/h: 944 x 651 x 1473 mm, 1.55 kW with heater",
+   "url": "https://victormarine.com/wp-content/uploads/2024/08/CS500-Datasheet.pdf"
+  },
+  "hamann": {
+   "what": "Hamann HL-CONT Compact 0125 sewage plant, about 16 persons (smallest size): layout A 800 x 500 x 900 mm",
+   "url": "https://www.hamannag.com/sewage-treatment-plants/hl-cont-compact/"
+  },
+  "skylla": {
+   "what": "Victron Skylla-TG 24/100 battery charger: 365 H x 250 W x 257 D mm, 230 V AC input",
+   "url": "https://www.victronenergy.com/upload/documents/Datasheet-Skylla-Charger-EN.pdf"
+  },
+  "eae": {
+   "what": "EAE KMA-M marine ladder tray: widths 100-750 mm in 50 mm steps, side rails 40/50 mm",
+   "url": "https://www.eaeelectric.com/storage/en/brochures/marine-type-cable-tray-sytems.pdf"
+  }
+ },
+ "boxes": [
+  {
+   "name": "ME1",
+   "at": [
+    1600,
+    1558,
+    300
+   ],
+   "size": [
+    3192,
+    2284,
+    2225
+   ],
+   "role": "main engine stbd",
+   "model": "Cat 3516C",
+   "src": "cat3516c"
+  },
+  {
+   "name": "ME2",
+   "at": [
+    1600,
+    6158,
+    300
+   ],
+   "size": [
+    3192,
+    2284,
+    2225
+   ],
+   "role": "main engine port",
+   "model": "Cat 3516C",
+   "src": "cat3516c"
+  },
+  {
+   "name": "SH1",
+   "at": [
+    0,
+    2550,
+    750
+   ],
+   "size": [
+    1600,
+    300,
+    300
+   ],
+   "role": "drive shaft stbd",
+   "model": null,
+   "src": null
+  },
+  {
+   "name": "SH2",
+   "at": [
+    0,
+    7150,
+    750
+   ],
+   "size": [
+    1600,
+    300,
+    300
+   ],
+   "role": "drive shaft port",
+   "model": null,
+   "src": null
+  },
+  {
+   "name": "DG1",
+   "at": [
+    6000,
+    450,
+    0
+   ],
+   "size": [
+    1589,
+    724,
+    1132
+   ],
+   "role": "generator set stbd",
+   "model": "Cat C4.4 107 kVA open",
+   "src": "catc44"
+  },
+  {
+   "name": "DG2",
+   "at": [
+    6000,
+    8826,
+    0
+   ],
+   "size": [
+    1589,
+    724,
+    1132
+   ],
+   "role": "generator set port",
+   "model": "Cat C4.4 107 kVA open",
+   "src": "catc44"
+  },
+  {
+   "name": "MSB",
+   "at": [
+    9400,
+    3000,
+    0
+   ],
+   "size": [
+    600,
+    4000,
+    2000
+   ],
+   "role": "main switchboard, 5 bays",
+   "model": "5x Rittal TS 8806.500",
+   "src": "ts8"
+  },
+  {
+   "name": "AMS",
+   "at": [
+    9600,
+    8000,
+    0
+   ],
+   "size": [
+    600,
+    800,
+    2000
+   ],
+   "role": "alarm and monitoring cabinet",
+   "model": "Rittal TS 8806.500",
+   "src": "ts8"
+  },
+  {
+   "name": "FGSP",
+   "at": [
+    5800,
+    4000,
+    0
+   ],
+   "size": [
+    1205,
+    470,
+    460
+   ],
+   "role": "fire and GS pump 15 kW",
+   "model": "Azcue CA-65/20A on base plate",
+   "src": "azcue"
+  },
+  {
+   "name": "BILP",
+   "at": [
+    5800,
+    5750,
+    0
+   ],
+   "size": [
+    400,
+    178,
+    207
+   ],
+   "role": "bilge pump 0.37 kW",
+   "model": "Azcue CA-32/0.5 monobloc",
+   "src": "azcue"
+  },
+  {
+   "name": "FOTP",
+   "at": [
+    7700,
+    4050,
+    0
+   ],
+   "size": [
+    465,
+    208,
+    265
+   ],
+   "role": "FO transfer pump 0.75 kW",
+   "model": "Azcue CA-40/1A monobloc",
+   "src": "azcue"
+  },
+  {
+   "name": "SEP",
+   "at": [
+    7300,
+    5300,
+    0
+   ],
+   "size": [
+    610,
+    510,
+    1020
+   ],
+   "role": "FO separator 0.7 kW",
+   "model": "Alfa Laval MIB 303 module",
+   "src": "mib303"
+  },
+  {
+   "name": "AC1",
+   "at": [
+    400,
+    650,
+    0
+   ],
+   "size": [
+    855,
+    600,
+    630
+   ],
+   "role": "starting air compressor 1",
+   "model": "Sauer WP22L",
+   "src": "sauer"
+  },
+  {
+   "name": "AC2",
+   "at": [
+    400,
+    8750,
+    0
+   ],
+   "size": [
+    855,
+    600,
+    630
+   ],
+   "role": "starting air compressor 2",
+   "model": "Sauer WP22L",
+   "src": "sauer"
+  },
+  {
+   "name": "HPU1",
+   "at": [
+    300,
+    3700,
+    0
+   ],
+   "size": [
+    1300,
+    1000,
+    1000
+   ],
+   "role": "Z-drive steering HPU 1, 22 kW",
+   "model": "TMT NSS-055 (stand-in)",
+   "src": "tmt_hpu"
+  },
+  {
+   "name": "HPU2",
+   "at": [
+    300,
+    5300,
+    0
+   ],
+   "size": [
+    1300,
+    1000,
+    1000
+   ],
+   "role": "Z-drive steering HPU 2, 22 kW",
+   "model": "TMT NSS-055 (stand-in)",
+   "src": "tmt_hpu"
+  },
+  {
+   "name": "PH1",
+   "at": [
+    4000,
+    3950,
+    0
+   ],
+   "size": [
+    493,
+    242,
+    434
+   ],
+   "role": "ME1 jacket-water preheater 12 kW",
+   "model": "Hotstart CSM3120A-5A0",
+   "src": "hotstart"
+  },
+  {
+   "name": "PH2",
+   "at": [
+    4000,
+    5808,
+    0
+   ],
+   "size": [
+    493,
+    242,
+    434
+   ],
+   "role": "ME2 jacket-water preheater 12 kW",
+   "model": "Hotstart CSM3120A-5A0",
+   "src": "hotstart"
+  },
+  {
+   "name": "HYD",
+   "at": [
+    1800,
+    8635,
+    0
+   ],
+   "size": [
+    1100,
+    715,
+    1450
+   ],
+   "role": "FW hydrophore 2x 1.5 kW",
+   "model": "SILI ZYGW0.2/0.4",
+   "src": "sili"
+  },
+  {
+   "name": "OWS",
+   "at": [
+    3700,
+    8650,
+    0
+   ],
+   "size": [
+    944,
+    651,
+    1473
+   ],
+   "role": "oily water separator 1.55 kW",
+   "model": "Victor Marine CS500",
+   "src": "cs500"
+  },
+  {
+   "name": "STP",
+   "at": [
+    3000,
+    650,
+    0
+   ],
+   "size": [
+    800,
+    500,
+    900
+   ],
+   "role": "sewage treatment",
+   "model": "Hamann HL-CONT Compact 0125, layout A",
+   "src": "hamann"
+  },
+  {
+   "name": "BCH",
+   "at": [
+    10743,
+    1300,
+    1000
+   ],
+   "size": [
+    257,
+    250,
+    365
+   ],
+   "role": "battery charger 24 V 100 A, bulkhead-mounted",
+   "model": "Victron Skylla-TG 24/100",
+   "src": "skylla"
+  },
+  {
+   "name": "FLOOR",
+   "at": [
+    0,
+    0,
+    -100
+   ],
+   "size": [
+    11000,
+    10000,
+    100
+   ],
+   "role": "hull"
+  },
+  {
+   "name": "DECKHEAD",
+   "at": [
+    0,
+    0,
+    4300
+   ],
+   "size": [
+    11000,
+    10000,
+    100
+   ],
+   "role": "hull"
+  },
+  {
+   "name": "BHD_AFT",
+   "at": [
+    -100,
+    0,
+    -100
+   ],
+   "size": [
+    100,
+    10000,
+    4500
+   ],
+   "role": "hull"
+  },
+  {
+   "name": "BHD_FWD",
+   "at": [
+    11000,
+    0,
+    -100
+   ],
+   "size": [
+    100,
+    10000,
+    4500
+   ],
+   "role": "hull"
+  },
+  {
+   "name": "SHELL_S",
+   "at": [
+    -100,
+    -100,
+    -100
+   ],
+   "size": [
+    11200,
+    100,
+    4500
+   ],
+   "role": "hull"
+  },
+  {
+   "name": "SHELL_P",
+   "at": [
+    -100,
+    10000,
+    -100
+   ],
+   "size": [
+    11200,
+    100,
+    4500
+   ],
+   "role": "hull"
+  },
+  {
+   "name": "TP_S",
+   "at": [
+    700,
+    700,
+    3950
+   ],
+   "size": [
+    9400,
+    600,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "TP_P",
+   "at": [
+    700,
+    8700,
+    3950
+   ],
+   "size": [
+    9400,
+    600,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "TP_F",
+   "at": [
+    9400,
+    700,
+    3950
+   ],
+   "size": [
+    600,
+    8600,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "TP_M",
+   "at": [
+    9400,
+    3000,
+    2450
+   ],
+   "size": [
+    600,
+    3400,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "R_MS",
+   "at": [
+    9550,
+    3000,
+    2550
+   ],
+   "size": [
+    300,
+    300,
+    1400
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "R_MP",
+   "at": [
+    9550,
+    6100,
+    2550
+   ],
+   "size": [
+    300,
+    300,
+    1400
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "TP_C1",
+   "at": [
+    5300,
+    700,
+    3950
+   ],
+   "size": [
+    300,
+    5300,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "TS_C",
+   "at": [
+    600,
+    4850,
+    3050
+   ],
+   "size": [
+    8350,
+    300,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "TS_A",
+   "at": [
+    8650,
+    4850,
+    3050
+   ],
+   "size": [
+    300,
+    3700,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "S_MSBD",
+   "at": [
+    9550,
+    7200,
+    1300
+   ],
+   "size": [
+    300,
+    300,
+    1750
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "S_MSBB",
+   "at": [
+    8650,
+    7250,
+    3050
+   ],
+   "size": [
+    1200,
+    200,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "S_AMSD",
+   "at": [
+    9100,
+    8250,
+    1200
+   ],
+   "size": [
+    300,
+    300,
+    1850
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "S_AMSB",
+   "at": [
+    8650,
+    8300,
+    3050
+   ],
+   "size": [
+    750,
+    200,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_DG1.G",
+   "at": [
+    7851,
+    850,
+    700
+   ],
+   "size": [
+    300,
+    300,
+    3250.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_DG2.G",
+   "at": [
+    7851,
+    8850,
+    700
+   ],
+   "size": [
+    300,
+    300,
+    3250.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_DG1.C",
+   "at": [
+    6250,
+    1374,
+    600
+   ],
+   "size": [
+    300,
+    300,
+    2450.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "B_DG1.C",
+   "at": [
+    6250.0,
+    1374.0,
+    3050.0
+   ],
+   "size": [
+    300,
+    3776.0,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_DG2.C",
+   "at": [
+    6250,
+    8326,
+    600
+   ],
+   "size": [
+    300,
+    300,
+    2450.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "B_DG2.C",
+   "at": [
+    6250.0,
+    4850.0,
+    3050.0
+   ],
+   "size": [
+    300,
+    3776.0,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_FGSP.P",
+   "at": [
+    5300,
+    3950,
+    100
+   ],
+   "size": [
+    300,
+    300,
+    3850.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_BILP.P",
+   "at": [
+    5300,
+    5689,
+    0
+   ],
+   "size": [
+    300,
+    300,
+    3950.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_FOTP.P",
+   "at": [
+    7780,
+    3550,
+    0
+   ],
+   "size": [
+    300,
+    300,
+    3950.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_FOTP.P",
+   "at": [
+    7780.0,
+    850.0,
+    3950.0
+   ],
+   "size": [
+    300,
+    3000.0,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_SEP.P",
+   "at": [
+    7450,
+    6010,
+    500
+   ],
+   "size": [
+    300,
+    300,
+    3450.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_SEP.P",
+   "at": [
+    7450.0,
+    6010.0,
+    3950.0
+   ],
+   "size": [
+    300,
+    3140.0,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_AC1.P",
+   "at": [
+    1455,
+    850,
+    200
+   ],
+   "size": [
+    300,
+    300,
+    3750.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_AC2.P",
+   "at": [
+    1455,
+    8850,
+    200
+   ],
+   "size": [
+    300,
+    300,
+    3750.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_HPU1.P",
+   "at": [
+    1800,
+    3950,
+    500
+   ],
+   "size": [
+    300,
+    300,
+    3450.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_HPU1.P",
+   "at": [
+    1800.0,
+    850.0,
+    3950.0
+   ],
+   "size": [
+    300,
+    3400.0,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_HPU2.P",
+   "at": [
+    1800,
+    5800,
+    500
+   ],
+   "size": [
+    300,
+    300,
+    3450.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_HPU2.P",
+   "at": [
+    1800.0,
+    5800.0,
+    3950.0
+   ],
+   "size": [
+    300,
+    3350.0,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_PH1.P",
+   "at": [
+    4693,
+    3921,
+    100
+   ],
+   "size": [
+    300,
+    300,
+    3850.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_PH1.P",
+   "at": [
+    4693.0,
+    850.0,
+    3950.0
+   ],
+   "size": [
+    300,
+    3371.0,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_PH2.P",
+   "at": [
+    4693,
+    5779,
+    100
+   ],
+   "size": [
+    300,
+    300,
+    3850.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_PH2.P",
+   "at": [
+    4693.0,
+    5779.0,
+    3950.0
+   ],
+   "size": [
+    300,
+    3371.0,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_HYD.P",
+   "at": [
+    3100,
+    8850,
+    500
+   ],
+   "size": [
+    300,
+    300,
+    3450.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_OWS.P",
+   "at": [
+    4844,
+    8850,
+    600
+   ],
+   "size": [
+    300,
+    300,
+    3350.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_STP.P",
+   "at": [
+    4000,
+    850,
+    400
+   ],
+   "size": [
+    300,
+    300,
+    3550.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_BCH.P",
+   "at": [
+    10243,
+    1275,
+    900
+   ],
+   "size": [
+    300,
+    300,
+    3050.0
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "B_BCH.P",
+   "at": [
+    9550.0,
+    1275.0,
+    3950.0
+   ],
+   "size": [
+    993.0,
+    300,
+    100
+   ],
+   "tray": true,
+   "net": "power"
+  },
+  {
+   "name": "D_FGSP.S",
+   "at": [
+    6050,
+    4850,
+    150
+   ],
+   "size": [
+    300,
+    300,
+    2900.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_SEP.S",
+   "at": [
+    7350,
+    4850,
+    700
+   ],
+   "size": [
+    300,
+    300,
+    2350.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_HPU1.S",
+   "at": [
+    650,
+    4850,
+    600
+   ],
+   "size": [
+    300,
+    300,
+    2450.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_HPU2.S",
+   "at": [
+    650,
+    4850,
+    400
+   ],
+   "size": [
+    300,
+    300,
+    2650.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_ME1.S",
+   "at": [
+    3150,
+    4042,
+    1300
+   ],
+   "size": [
+    300,
+    300,
+    1750.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "B_ME1.S",
+   "at": [
+    3150.0,
+    4042.0,
+    3050.0
+   ],
+   "size": [
+    300,
+    1108.0,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "D_ME2.S",
+   "at": [
+    3150,
+    5658,
+    1300
+   ],
+   "size": [
+    300,
+    300,
+    1750.0
+   ],
+   "tray": true,
+   "net": "signal"
+  },
+  {
+   "name": "B_ME2.S",
+   "at": [
+    3150.0,
+    4850.0,
+    3050.0
+   ],
+   "size": [
+    300,
+    1108.0,
+    100
+   ],
+   "tray": true,
+   "net": "signal"
+  }
+ ],
+ "specs": [
+  {
+   "name": "P70",
+   "od_mm": 39,
+   "r_min_mm": 234,
+   "sys": "lv_power",
+   "solver": "cable",
+   "cable": "RFOU 0.6/1 kV 3x70 mm2",
+   "od_src": "rfou",
+   "bend": "6D braided",
+   "bend_src": "dnv_bend"
+  },
+  {
+   "name": "P16",
+   "od_mm": 22.5,
+   "r_min_mm": 135,
+   "sys": "lv_power",
+   "solver": "cable",
+   "cable": "RFOU 0.6/1 kV 3x16 mm2",
+   "od_src": "rfou",
+   "bend": "6D braided",
+   "bend_src": "dnv_bend"
+  },
+  {
+   "name": "P6",
+   "od_mm": 17.5,
+   "r_min_mm": 105,
+   "sys": "lv_power",
+   "solver": "cable",
+   "cable": "RFOU 0.6/1 kV 3x6 mm2",
+   "od_src": "rfou",
+   "bend": "6D braided",
+   "bend_src": "dnv_bend"
+  },
+  {
+   "name": "P2",
+   "od_mm": 14.5,
+   "r_min_mm": 87,
+   "sys": "lv_power",
+   "solver": "cable",
+   "cable": "RFOU 0.6/1 kV 3x2.5 mm2",
+   "od_src": "rfou",
+   "bend": "6D braided",
+   "bend_src": "dnv_bend"
+  },
+  {
+   "name": "S",
+   "od_mm": 13,
+   "r_min_mm": 104,
+   "sys": "lv_signal",
+   "solver": "cable",
+   "cable": "RFOU(c) 250 V 2x2x0.75 mm2",
+   "od_src": "rfou",
+   "bend": "8D collective screen",
+   "bend_src": "dnv_bend"
+  }
+ ],
+ "ports": [
+  {
+   "name": "DG1.G",
+   "spec": "P70",
+   "p": [
+    7639,
+    1000,
+    900
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.G1",
+   "spec": "P70",
+   "p": [
+    9700.0,
+    3750,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "DG2.G",
+   "spec": "P70",
+   "p": [
+    7639,
+    9000,
+    900
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.G2",
+   "spec": "P70",
+   "p": [
+    9700.0,
+    3860,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "MSB.F1",
+   "spec": "P6",
+   "p": [
+    9700.0,
+    3970,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "FGSP.P",
+   "spec": "P6",
+   "p": [
+    5750,
+    4100,
+    300
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F2",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    4080,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "BILP.P",
+   "spec": "P2",
+   "p": [
+    5750,
+    5839,
+    100
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F3",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    4190,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "FOTP.P",
+   "spec": "P2",
+   "p": [
+    7930,
+    4000,
+    150
+   ],
+   "ax": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F4",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    4300,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "SEP.P",
+   "spec": "P2",
+   "p": [
+    7600,
+    5860,
+    700
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F5",
+   "spec": "P6",
+   "p": [
+    9700.0,
+    4410,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "AC1.P",
+   "spec": "P6",
+   "p": [
+    1305,
+    1000,
+    400
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F6",
+   "spec": "P6",
+   "p": [
+    9700.0,
+    4520,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "AC2.P",
+   "spec": "P6",
+   "p": [
+    1305,
+    9000,
+    400
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F7",
+   "spec": "P16",
+   "p": [
+    9700.0,
+    4630,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "HPU1.P",
+   "spec": "P16",
+   "p": [
+    1650,
+    4100,
+    700
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F8",
+   "spec": "P16",
+   "p": [
+    9700.0,
+    4740,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "HPU2.P",
+   "spec": "P16",
+   "p": [
+    1650,
+    5950,
+    700
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F9",
+   "spec": "P6",
+   "p": [
+    9700.0,
+    4850,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "PH1.P",
+   "spec": "P6",
+   "p": [
+    4543,
+    4071,
+    300
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F10",
+   "spec": "P6",
+   "p": [
+    9700.0,
+    4960,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "PH2.P",
+   "spec": "P6",
+   "p": [
+    4543,
+    5929,
+    300
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F11",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    5070,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "HYD.P",
+   "spec": "P2",
+   "p": [
+    2950,
+    9000,
+    700
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F12",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    5180,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "OWS.P",
+   "spec": "P2",
+   "p": [
+    4694,
+    9000,
+    800
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F13",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    5290,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "STP.P",
+   "spec": "P2",
+   "p": [
+    3850,
+    1000,
+    600
+   ],
+   "ax": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.F14",
+   "spec": "P2",
+   "p": [
+    9700.0,
+    5400,
+    2050
+   ],
+   "ax": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "BCH.P",
+   "spec": "P2",
+   "p": [
+    10693,
+    1425,
+    1100
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "DG1.C",
+   "spec": "S",
+   "p": [
+    6400,
+    1224,
+    800
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "MSB.S1",
+   "spec": "S",
+   "p": [
+    9700.0,
+    7050,
+    1500
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "DG2.C",
+   "spec": "S",
+   "p": [
+    6400,
+    8776,
+    800
+   ],
+   "ax": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "name": "MSB.S2",
+   "spec": "S",
+   "p": [
+    9700.0,
+    7050,
+    1650
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S1",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1400
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MSB.S3",
+   "spec": "S",
+   "p": [
+    9700.0,
+    7050,
+    1800
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "ME1.S",
+   "spec": "S",
+   "p": [
+    3300,
+    3892,
+    1500
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S2",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1480
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "ME2.S",
+   "spec": "S",
+   "p": [
+    3300,
+    6108,
+    1500
+   ],
+   "ax": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S3",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1560
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HPU1.S",
+   "spec": "S",
+   "p": [
+    800,
+    4750,
+    800
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S4",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1640
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HPU2.S",
+   "spec": "S",
+   "p": [
+    800,
+    5250,
+    600
+   ],
+   "ax": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S5",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1720
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "SEP.S",
+   "spec": "S",
+   "p": [
+    7500,
+    5250,
+    900
+   ],
+   "ax": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S6",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1800
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "FGSP.S",
+   "spec": "S",
+   "p": [
+    6200,
+    4520,
+    350
+   ],
+   "ax": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "AMS.S7",
+   "spec": "S",
+   "p": [
+    9550,
+    8400,
+    1880
+   ],
+   "ax": [
+    -1,
+    0,
+    0
+   ]
+  }
+ ],
+ "cables": [
+  {
+   "tag": "G1",
+   "a": "DG1.G",
+   "b": "MSB.G1",
+   "spec": "P70"
+  },
+  {
+   "tag": "G2",
+   "a": "DG2.G",
+   "b": "MSB.G2",
+   "spec": "P70"
+  },
+  {
+   "tag": "F1",
+   "a": "MSB.F1",
+   "b": "FGSP.P",
+   "spec": "P6"
+  },
+  {
+   "tag": "F2",
+   "a": "MSB.F2",
+   "b": "BILP.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "F3",
+   "a": "MSB.F3",
+   "b": "FOTP.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "F4",
+   "a": "MSB.F4",
+   "b": "SEP.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "F5",
+   "a": "MSB.F5",
+   "b": "AC1.P",
+   "spec": "P6"
+  },
+  {
+   "tag": "F6",
+   "a": "MSB.F6",
+   "b": "AC2.P",
+   "spec": "P6"
+  },
+  {
+   "tag": "F7",
+   "a": "MSB.F7",
+   "b": "HPU1.P",
+   "spec": "P16"
+  },
+  {
+   "tag": "F8",
+   "a": "MSB.F8",
+   "b": "HPU2.P",
+   "spec": "P16"
+  },
+  {
+   "tag": "F9",
+   "a": "MSB.F9",
+   "b": "PH1.P",
+   "spec": "P6"
+  },
+  {
+   "tag": "F10",
+   "a": "MSB.F10",
+   "b": "PH2.P",
+   "spec": "P6"
+  },
+  {
+   "tag": "F11",
+   "a": "MSB.F11",
+   "b": "HYD.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "F12",
+   "a": "MSB.F12",
+   "b": "OWS.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "F13",
+   "a": "MSB.F13",
+   "b": "STP.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "F14",
+   "a": "MSB.F14",
+   "b": "BCH.P",
+   "spec": "P2"
+  },
+  {
+   "tag": "C1",
+   "a": "DG1.C",
+   "b": "MSB.S1",
+   "spec": "S"
+  },
+  {
+   "tag": "C2",
+   "a": "DG2.C",
+   "b": "MSB.S2",
+   "spec": "S"
+  },
+  {
+   "tag": "C3",
+   "a": "AMS.S1",
+   "b": "MSB.S3",
+   "spec": "S"
+  },
+  {
+   "tag": "C4",
+   "a": "ME1.S",
+   "b": "AMS.S2",
+   "spec": "S"
+  },
+  {
+   "tag": "C5",
+   "a": "ME2.S",
+   "b": "AMS.S3",
+   "spec": "S"
+  },
+  {
+   "tag": "C6",
+   "a": "HPU1.S",
+   "b": "AMS.S4",
+   "spec": "S"
+  },
+  {
+   "tag": "C7",
+   "a": "HPU2.S",
+   "b": "AMS.S5",
+   "spec": "S"
+  },
+  {
+   "tag": "C8",
+   "a": "SEP.S",
+   "b": "AMS.S6",
+   "spec": "S"
+  },
+  {
+   "tag": "C9",
+   "a": "FGSP.S",
+   "b": "AMS.S7",
+   "spec": "S"
+  }
+ ]
+}

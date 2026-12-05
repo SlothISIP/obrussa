@@ -1,0 +1,133 @@
+{
+  "id": "automotive.v1",
+  "edition": {"hash": "645a2884d1389368", "rules": "999b05a2c5e2302e"},
+  "eps_mm": 0.05,
+  "safety_margin_mm": 1.0,
+  "tess_deflection_max_mm": 0.2,
+  "pipe_ortho_deg": 5.0,
+  "solver_timeout_s": 8.0,
+  "candidate_n": 3,
+  "cell_mm_min": 2.0,
+  "cell_mm_max": 20.0,
+  "cable_bend_extra": 15,
+  "pipe_elbow_extra": 80,
+  "wall_milli": 1000,
+  "wall_band_cells": 0,
+  "tray_fill_max": 0.4,
+  "clip_span_mm": { "cable": 400, "pipe": 1500 },
+  "clip_end_mm": 150,
+  "redundancy_sep_mm": 1000,
+  "queue_order": ["hv", "fuel", "water_waste", "water_potable", "lv_power", "lv_signal", "air", "other"],
+  "bend_k": {
+    "unshielded": 3,
+    "shielded": 5,
+    "bundle": 6,
+    "ethernet": 4,
+    "hv": 8
+  },
+  "segregation_mm": {
+    "lv_power": {
+      "lv_power": 0,
+      "lv_signal": 50,
+      "hv": 150,
+      "water_potable": 100,
+      "water_waste": 100,
+      "fuel": 200,
+      "air": 50,
+      "other": 50
+    },
+    "lv_signal": {
+      "lv_power": 50,
+      "lv_signal": 0,
+      "hv": 200,
+      "water_potable": 100,
+      "water_waste": 100,
+      "fuel": 200,
+      "air": 50,
+      "other": 50
+    },
+    "hv": {
+      "lv_power": 150,
+      "lv_signal": 200,
+      "hv": 0,
+      "water_potable": 200,
+      "water_waste": 200,
+      "fuel": 300,
+      "air": 100,
+      "other": 100
+    },
+    "water_potable": {
+      "lv_power": 100,
+      "lv_signal": 100,
+      "hv": 200,
+      "water_potable": 0,
+      "water_waste": 50,
+      "fuel": 150,
+      "air": 50,
+      "other": 50
+    },
+    "water_waste": {
+      "lv_power": 100,
+      "lv_signal": 100,
+      "hv": 200,
+      "water_potable": 50,
+      "water_waste": 0,
+      "fuel": 150,
+      "air": 50,
+      "other": 50
+    },
+    "fuel": {
+      "lv_power": 200,
+      "lv_signal": 200,
+      "hv": 300,
+      "water_potable": 150,
+      "water_waste": 150,
+      "fuel": 0,
+      "air": 100,
+      "other": 100
+    },
+    "air": {
+      "lv_power": 50,
+      "lv_signal": 50,
+      "hv": 100,
+      "water_potable": 50,
+      "water_waste": 50,
+      "fuel": 100,
+      "air": 0,
+      "other": 50
+    },
+    "other": {
+      "lv_power": 50,
+      "lv_signal": 50,
+      "hv": 100,
+      "water_potable": 50,
+      "water_waste": 50,
+      "fuel": 100,
+      "air": 50,
+      "other": 0
+    }
+  },
+  "sources": {
+    "eps_mm": "in-house starter value, grounds unconfirmed",
+    "safety_margin_mm": "in-house starter value, grounds unconfirmed",
+    "tess_deflection_max_mm": "in-house starter value, grounds unconfirmed",
+    "pipe_ortho_deg": "in-house starter value, grounds unconfirmed",
+    "solver_timeout_s": "in-house starter value, grounds unconfirmed",
+    "candidate_n": "in-house starter value, grounds unconfirmed",
+    "cell_mm_min": "in-house starter value, grounds unconfirmed",
+    "cell_mm_max": "in-house starter value, grounds unconfirmed",
+    "cable_bend_extra": "in-house starter value, grounds unconfirmed",
+    "pipe_elbow_extra": "in-house starter value, grounds unconfirmed",
+    "wall_milli": "in-house starter value, grounds unconfirmed",
+    "wall_band_cells": "in-house starter value, grounds unconfirmed",
+    "tray_fill_max": "in-house starter value, grounds unconfirmed",
+    "clip_span_mm": "IEEE 45.8 (in-house reading, not certified)",
+    "clip_span_mm.cable": "IEEE 45.8 (in-house reading, not certified)",
+    "clip_span_mm.pipe": "IEEE 45.8 (in-house reading, not certified)",
+    "clip_end_mm": "in-house starter value, grounds unconfirmed",
+    "redundancy_sep_mm": "in-house starter value, grounds unconfirmed",
+    "bend_k": "in-house starter value, grounds unconfirmed",
+    "segregation_mm": "in-house starter value, grounds unconfirmed",
+    "segregation_mm.hv.lv_signal": "IEC 60092-352 §6.3 (in-house reading, not certified)"
+  }
+}

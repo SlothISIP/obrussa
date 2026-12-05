@@ -1,0 +1,5 @@
+{
+  "id": "G7",
+  "scene": "same input 100 times",
+  "expect": "identical path hash"
+}

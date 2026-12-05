@@ -1,0 +1,27 @@
+{
+ "accepted": 57,
+ "assigned": 57,
+ "bends": 454,
+ "by_sys": {
+  "fuel": 4,
+  "lv_power": 21,
+  "lv_signal": 20,
+  "water_potable": 7,
+  "water_waste": 5
+ },
+ "cell": "f1-n100-s10",
+ "obrussa": "f1-n100-s10.queue.obrussa",
+ "length_mm": 1108846.3,
+ "method": "queue",
+ "pool_sha": "790aa1f60e01b413",
+ "recheck": false,
+ "recheck_failed": [],
+ "refused": [],
+ "run_status": {
+  "verified": 57
+ },
+ "runs_in_cell": 105,
+ "runs_in_document": 57,
+ "tag": "m1",
+ "wall_s": 231.2
+}

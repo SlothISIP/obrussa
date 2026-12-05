@@ -1,0 +1,5 @@
+{
+  "id": "G1",
+  "scene": "empty two ports, cable OD=6 k=5",
+  "expect": "length <= euclid*1.05, verified"
+}

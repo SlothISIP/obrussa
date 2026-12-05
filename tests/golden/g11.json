@@ -1,0 +1,6 @@
+{
+  "id": "G11",
+  "scene": "generated corpus, 12 kinds × seed 0..19, port pairs per system",
+  "expect": "solver illegal=0, ratio_length<=1.00, ratio_bends<=1.00, baseline illegal>0",
+  "nightly": true
+}

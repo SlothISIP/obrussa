@@ -1,0 +1,5 @@
+{
+  "id": "G4",
+  "scene": "hv then water greedy",
+  "expect": "surface >= 200 mm"
+}

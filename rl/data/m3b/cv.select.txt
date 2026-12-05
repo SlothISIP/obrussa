@@ -1,0 +1,7 @@
+6 folds: ds.f1-n500-s10 ds.f1-n500-s9 ds.f3-n500-s10 ds.f3-n500-s9 ds.f5-n500-s10 ds.f5-n500-s9
+  d 16 T 1  best epoch 30  mean tail AUC 0.8324   per fold 0.895 0.859 0.852 0.857 0.763 0.768
+  d 16 T 2  best epoch 30  mean tail AUC 0.8339   per fold 0.897 0.861 0.851 0.865 0.755 0.774
+  d 32 T 1  best epoch 30  mean tail AUC 0.8417   per fold 0.905 0.864 0.861 0.862 0.774 0.785   <- pick
+  d 32 T 2  best epoch 30  mean tail AUC 0.8400   per fold 0.903 0.862 0.857 0.866 0.772 0.779
+  references (mean tail AUC over the same folds): coverage score 0.7856, logistic on the five hand-made features 0.7950
+pick: {"d": 32, "T": 1, "epochs": 30, "cv_mean_auc": 0.8417456521976371}

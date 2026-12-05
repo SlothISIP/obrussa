@@ -1,0 +1,5 @@
+{
+  "id": "G3",
+  "scene": "4mm gap, OD=6",
+  "expect": "NO_PATH, no run committed"
+}

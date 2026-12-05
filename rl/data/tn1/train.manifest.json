@@ -1,0 +1,31 @@
+{
+ "base": true,
+ "canon_fnv": "9af45f58b6396df8",
+ "canon_sha256": "f31f8d0f2649eb0d4654d424036ac874acbbb9219f8a156290fa8d1273ad5065",
+ "corpus_sha256": "392db9be7c58f8d56c0d4d896f9ec529ba98fc477024d7e735595828ee157a85",
+ "dir": "build/traynet/train",
+ "dirty": false,
+ "exe_sha256": "5d0389ba5904c48ae695ca6faca405a61aac28aa6cc13b02028968e042a0d255",
+ "head": "409a948",
+ "k": 32,
+ "max_pair": 0,
+ "rows": 1118,
+ "scene_filter": [],
+ "scenes": 199,
+ "seqs": 28315,
+ "shards": [
+  "shard.0.jsonl",
+  "shard.1.jsonl",
+  "shard.10.jsonl",
+  "shard.11.jsonl",
+  "shard.2.jsonl",
+  "shard.3.jsonl",
+  "shard.4.jsonl",
+  "shard.5.jsonl",
+  "shard.6.jsonl",
+  "shard.7.jsonl",
+  "shard.8.jsonl",
+  "shard.9.jsonl"
+ ],
+ "slow": 59
+}

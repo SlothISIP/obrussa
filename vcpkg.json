@@ -1,0 +1,14 @@
+{
+  "name": "obrussa",
+  "version-semver": "0.1.0",
+  "description": "Production CAD document + physics-constrained routing",
+  "dependencies": [
+    "sqlite3",
+    "opencascade",
+    {
+      "name": "qtbase",
+      "default-features": false,
+      "features": ["gui", "widgets", "opengl", "thread"]
+    }
+  ]
+}

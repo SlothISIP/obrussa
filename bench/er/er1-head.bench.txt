@@ -1,0 +1,80 @@
+baseline {"fail":{},"illegal":25,"legal":0,"median_bends":4,"median_length_mm":8654,"solved":25}
+compared {"baseline_median_bends":0,"baseline_median_length_mm":0,"cable":{"baseline_median_bends":0,"baseline_median_length_mm":0,"n_pair":0,"ratio_bends":2,"ratio_length":2,"solver_median_bends":0,"solver_median_length_mm":0},"n_pair":0,"pipe":{"baseline_median_bends":0,"baseline_median_length_mm":0,"n_pair":0,"ratio_bends":2,"ratio_length":2,"solver_median_bends":0,"solver_median_length_mm":0},"solver_median_bends":0,"solver_median_length_mm":0,"solver_missed":0,"solver_missed_fail":{}}
+corpus {"n_v1":1,"n_v2":0,"trays":{},"ver":"v1"}
+n_pair 25
+n_scene 1
+ratio_bends 2
+ratio_length 2
+split {"fnv":"40cd7d5af0a7387c","id":"split.v1","none":{"baseline":{"illegal":25,"legal":0,"solved":25},"clip_aim":{"aimed_none":5,"aimed_ok":12,"aimed_worse":8},"compared":{"baseline_median_bends":0,"baseline_median_length_mm":0,"n_pair":0,"solver_median_bends":0,"solver_median_length_mm":0,"solver_missed":0},"fail":{"C-CLIP":16,"C-STRAIGHT":1,"FIT":6,"TIMEOUT":2},"illegal":17,"n_pair":25,"n_scene":1,"solved":0}}
+solver.adopt {"aimed:margin/illegal":4,"aimed:ride/illegal":8,"direct/fail":6,"direct/illegal":1,"fit_bridge/illegal":1,"margin/illegal":1,"none/fail":2,"ride/illegal":2}
+solver.cand_i {"none":25}
+solver.clash_at n=0
+solver.clip_aim {"aimed_none":5,"aimed_ok":12,"aimed_worse":8}
+solver.clip_at n=16
+solver.clip_bend_at n=0
+solver.clip_bend_bound n=16
+solver.clip_bend_delta {"cable":25,"eligible":25,"short":0,"unsat":0,"would_reject":0,"would_reject_fail":0,"would_reject_illegal":0,"would_reject_solved":0,"would_reject_solved_clean":0,"would_reject_solved_gap":0}
+solver.clip_bend_sound {"ends":0,"min_margin_island":0,"min_margin_tray":0,"viol_island":0,"viol_tray":0}
+solver.clip_bend_sound_at n=0
+solver.clip_bound n=16
+solver.clip_class {"TRAY_REACHABLE":16}
+solver.clip_construct {"gate":23,"lane:none:no_path":23,"none:no_path":23}
+solver.clip_construct_at n=23
+solver.clip_fit {"usable_tray":16}
+solver.clip_gap {"baseline_cable":{"fillet_fail":0,"kinked":0,"n":0,"skew_1e6":0},"baseline_pipe":{"n":0,"skew_1e6":0},"cable":{"any":0,"any_loose":0,"arc_degenerate":0,"arc_over":0,"clash_deep":0,"clash_deep_timeout":0,"clash_inexact":0,"clash_risk":0,"exit_arc":0,"kinked":0,"n":0,"skew_1e3":0,"skew_1e6":0,"skew_2e2":0,"tan_jump":0,"tan_jump_max":0},"pipe":{"any":0,"any_loose":0,"clash_deep":0,"clash_deep_timeout":0,"clash_inexact":0,"clash_risk":0,"exit_elbow":0,"n":0,"skew_1e3":0,"skew_1e6":0,"skew_2e2":0}}
+solver.clip_gap_at n=0
+solver.clip_island n=0
+solver.clip_island_delta {"would_reject_fail":0,"would_reject_illegal":0,"would_reject_solved":0}
+solver.clip_n_tray {"48":16}
+solver.clip_via_miss {"rode":16}
+solver.clip_why {"astar":16,"cable":16,"in_tray":16}
+solver.clip_why_detail n=16
+solver.exit_knees {"ab:fail":12,"none:fail":13}
+solver.exit_knees_at n=12
+solver.fail {"C-CLIP":16,"C-STRAIGHT":1,"FIT":6,"TIMEOUT":2}
+solver.fill_at n=0
+solver.fit_why {"no_via":6}
+solver.illegal 17
+solver.median_bends 0
+solver.median_length_mm 0
+solver.n_tried {"1":25}
+solver.no_support {}
+solver.no_support_at n=0
+solver.pair_hash n=25
+solver.solved 0
+solver.stub_clash n=0
+solver.stub_clash_delta {"would_reject_fail":0,"would_reject_illegal":0,"would_reject_solved":0}
+solver.stub_refused {}
+solver.stub_refused_at n=0
+solver.time_cut {"cut":5,"no_cut":20}
+solver.waste_via {}
+time_cut F1 n_tried=1 cut=1 cand=none illegal:C-CLIP
+time_cut F14 n_tried=1 cut=1 cand=none illegal:C-CLIP
+time_cut C5 n_tried=1 cut=1 cand=none illegal:C-STRAIGHT
+time_cut C7 n_tried=1 cut=1 cand=none illegal:C-CLIP
+time_cut C9 n_tried=1 cut=1 cand=none illegal:C-CLIP
+pair G1 illegal:C-CLIP
+pair G2 illegal:C-CLIP
+pair F1 illegal:C-CLIP
+pair F2 illegal:C-CLIP
+pair F3 illegal:C-CLIP
+pair F4 fail:FIT
+pair F5 fail:FIT
+pair F6 fail:FIT
+pair F7 illegal:C-CLIP
+pair F8 illegal:C-CLIP
+pair F9 fail:FIT
+pair F10 illegal:C-CLIP
+pair F11 fail:TIMEOUT
+pair F12 illegal:C-CLIP
+pair F13 fail:TIMEOUT
+pair F14 illegal:C-CLIP
+pair C1 fail:FIT
+pair C2 illegal:C-CLIP
+pair C3 illegal:C-CLIP
+pair C4 illegal:C-CLIP
+pair C5 illegal:C-STRAIGHT
+pair C6 illegal:C-CLIP
+pair C7 illegal:C-CLIP
+pair C8 fail:FIT
+pair C9 illegal:C-CLIP

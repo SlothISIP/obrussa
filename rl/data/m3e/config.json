@@ -1,0 +1,39 @@
+{
+ "arms": [
+  "B2",
+  "B4"
+ ],
+ "b4_w": [
+  0.0,
+  0.0,
+  1.0,
+  0.0,
+  0.0
+ ],
+ "k": 90,
+ "n_draw": 128,
+ "names": [
+  "kill",
+  "live",
+  "frag",
+  "churn",
+  "deg"
+ ],
+ "p_not_read": "--without-p",
+ "p_w": null,
+ "p_z": null,
+ "scale": 4.0,
+ "train": {
+  "J_start_train": 308.5833,
+  "J_train": 308.5833,
+  "confirm": {
+   "B2": 307.3333,
+   "final": 308.5833,
+   "start": 308.5833
+  },
+  "n_evals": 18
+ },
+ "weights_file": null,
+ "weights_sha256": null,
+ "weights_sha256_of_record": "ab85cd31a395496a411c5f97d08f191b803cc2c342c89ac9add4ec8a6a08cb09"
+}

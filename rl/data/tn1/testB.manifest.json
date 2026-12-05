@@ -1,0 +1,31 @@
+{
+ "base": true,
+ "canon_fnv": "75b878cff320be33",
+ "canon_sha256": "8c92e12b8e696dbc2107af5445a9e031e545f2ff2fc356ccfce7a594d2892609",
+ "corpus_sha256": "e8b6289c2d04dee8737889e79100d6b65345e7796d62082aea0b4371bebc2c03",
+ "dir": "build/traynet/testB",
+ "dirty": false,
+ "exe_sha256": "5d0389ba5904c48ae695ca6faca405a61aac28aa6cc13b02028968e042a0d255",
+ "head": "b102b1f",
+ "k": 32,
+ "max_pair": 0,
+ "rows": 277,
+ "scene_filter": [],
+ "scenes": 48,
+ "seqs": 8782,
+ "shards": [
+  "shard.0.jsonl",
+  "shard.1.jsonl",
+  "shard.10.jsonl",
+  "shard.11.jsonl",
+  "shard.2.jsonl",
+  "shard.3.jsonl",
+  "shard.4.jsonl",
+  "shard.5.jsonl",
+  "shard.6.jsonl",
+  "shard.7.jsonl",
+  "shard.8.jsonl",
+  "shard.9.jsonl"
+ ],
+ "slow": 7
+}

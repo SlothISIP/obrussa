@@ -1,0 +1,1 @@
+{"T": 1, "cells": ["ds.f1-n500-s10", "ds.f1-n500-s9", "ds.f3-n500-s10", "ds.f3-n500-s9", "ds.f5-n500-s10", "ds.f5-n500-s9"], "d": 32, "epochs": 30, "model": "ls-caa9b57be50ab482", "positives": 3896, "samples": 28597, "seed": 0, "train_auc": 0.8932579388708668}

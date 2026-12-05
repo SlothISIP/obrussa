@@ -1,0 +1,58 @@
+row G1 n_seq=0 n_ok=0 first_ok=-1 pops=114 pushed=113 cut_fit=126 dup=0 cap=false n_island=48 n_edge=73 graph_fp=ac32e14c4357c504 cell=20
+  base G1 solved tn_fallback=took
+row G2 n_seq=0 n_ok=0 first_ok=-1 pops=225 pushed=224 cut_fit=265 dup=0 cap=false n_island=48 n_edge=73 graph_fp=9aae13372dc602eb cell=20
+  base G2 solved tn_fallback=took
+row F1 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=65 graph_fp=475d6b9db5a5ce3a cell=20
+  base F1 solved tn_fallback=took
+row F2 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=448bcbfc70cb9cd8 cell=20
+  base F2 solved tn_fallback=took
+row F3 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=483a194dd8615065 cell=20
+  base F3 solved tn_fallback=took
+row F4 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=da6f383e754ac1ab cell=20
+  base F4 solved tn_fallback=took
+row F5 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=65 graph_fp=c2321355693085cb cell=20
+  base F5 solved tn_fallback=took
+row F6 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=65 graph_fp=9cbad975e16cee78 cell=20
+  base F6 solved tn_fallback=took
+row F7 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=70 graph_fp=31b8aaad3a7287a8 cell=20
+  base F7 solved tn_fallback=took
+row F8 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=70 graph_fp=368ac44e35bacaee cell=20
+  base F8 solved tn_fallback=took
+row F9 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=65 graph_fp=7dd8df8777af2233 cell=20
+  base F9 solved tn_fallback=took
+row F10 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=65 graph_fp=6649d0522fe5b6fd cell=20
+  base F10 solved tn_fallback=took
+row F11 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=6544acfa29cae956 cell=20
+  base F11 solved tn_fallback=took
+row F12 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=b414659c61bb38f2 cell=20
+  base F12 solved tn_fallback=took
+row F13 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=e5773e7b2b28bdb0 cell=20
+  base F13 solved tn_fallback=took
+row F14 n_seq=0 n_ok=0 first_ok=-1 pops=2 pushed=1 cut_fit=2 dup=0 cap=false n_island=48 n_edge=62 graph_fp=7667abfddf6d338c cell=20
+  base F14 solved tn_fallback=took
+row C1 n_seq=0 n_ok=0 first_ok=-1 pops=13 pushed=12 cut_fit=15 dup=0 cap=false n_island=48 n_edge=65 graph_fp=ab49e7a26e45ce2e cell=20
+  base C1 solved tn_fallback=took
+row C2 n_seq=0 n_ok=0 first_ok=-1 pops=13 pushed=12 cut_fit=15 dup=0 cap=false n_island=48 n_edge=65 graph_fp=e439e79fd816d215 cell=20
+  base C2 solved tn_fallback=took
+row C3 n_seq=0 n_ok=0 first_ok=-1 pops=22 pushed=21 cut_fit=30 dup=0 cap=false n_island=48 n_edge=65 graph_fp=b706e8006121c4fd cell=20
+  base C3 solved tn_fallback=took
+row C4 n_seq=1 n_ok=1 first_ok=0 pops=12 pushed=11 cut_fit=15 dup=0 cap=false n_island=48 n_edge=65 graph_fp=50ed00487b7bde5f cell=20
+  seq C4 0 solved corners=7 len=13913.412 B=7 L=13551.266 h=de3bb6277cc40af3
+  base C4 solved tn_fallback=took
+row C5 n_seq=1 n_ok=1 first_ok=0 pops=12 pushed=11 cut_fit=15 dup=0 cap=false n_island=48 n_edge=65 graph_fp=f18572697cd37b59 cell=20
+  seq C5 0 solved corners=7 len=13833.412 B=7 L=13471.266 h=a9df631732bcfbb
+  base C5 solved tn_fallback=took
+row C6 n_seq=1 n_ok=1 first_ok=0 pops=42 pushed=44 cut_fit=62 dup=0 cap=false n_island=48 n_edge=66 graph_fp=a77a80f236512577 cell=20
+  seq C6 0 solved corners=6 len=16095.412 B=6 L=15787.188 h=a244f813108d747e
+  base C6 solved tn_fallback=took
+row C7 n_seq=1 n_ok=1 first_ok=0 pops=22 pushed=22 cut_fit=31 dup=0 cap=false n_island=48 n_edge=65 graph_fp=63f6030ab73f514e cell=20
+  seq C7 0 solved corners=6 len=16215.412 B=6 L=15907.188 h=2fbdd8a19cbef53d
+  base C7 solved tn_fallback=took
+row C8 n_seq=1 n_ok=1 first_ok=0 pops=12 pushed=13 cut_fit=12 dup=0 cap=false n_island=48 n_edge=65 graph_fp=35831af426f4188b cell=20
+  seq C8 0 solved corners=6 len=9135.412 B=6 L=8827.188 h=ef72a29b951a972f
+  base C8 solved tn_fallback=took
+row C9 n_seq=1 n_ok=1 first_ok=0 pops=24 pushed=27 cut_fit=32 dup=0 cap=false n_island=48 n_edge=65 graph_fp=76f5be0f58b35df3 cell=20
+  seq C9 0 solved corners=7 len=11077.308 B=7 L=10797.046 h=308303b3c59754e6
+  base C9 solved tn_fallback=took
+echo family="er1" split="none" hops=null
+total rows=25 seq=6 ok=6 pairs_ok=6

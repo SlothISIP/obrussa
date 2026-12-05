@@ -1,0 +1,24 @@
+{
+  "title": "The passed count of the checks panel — a check in the real window",
+  "about": "Checks in the real window that the passed count of the checks panel is the same on every take. The same scene and the same move as the check of moving an imported part (im-move.tour.json): in the machinery space demo scene an HV run is recommended, and the imported part “Compressed air tank” is moved with “Move” onto the straight stretch of the HV cable (Y 1205). Before the fix the checks panel counted the checks of a run that stopped at the first failure, so the passed count differed from take to take (31, 103, 92). After the fix every part is checked and it always reads “483 passed” (of the “484 checks” before the move, the one tank fails). After an undo it reads “484 checks” again. A check screenplay without captions: pwsh scripts/tour.ps1 docs/demo/vr-report.tour.json build/vr/<take>.",
+  "fps": 2,
+  "size": [1920, 960],
+  "pos": [-9000, 0],
+  "steps": [
+    {"op": "layout", "nl_h": 200},
+    {"op": "demo", "kind": "demo", "ref": "d", "expect": {"hud": "runs 0"}},
+    {"op": "camera", "yaw": 0.0, "pitch": 1.45, "dist": 3045, "target": [4000, 1200, 896], "ms": 0},
+    {"op": "type", "text": "recommend from the generator HV terminal to the switchboard panel HV input", "cps": 40},
+    {"op": "enter", "expect": {"armed": true, "preview": "Recommend Generator HV terminal → Switchboard panel HV input"}},
+    {"op": "run", "ref": "r1", "expect": {"hud": "runs 1 (draft 0 · stale 0 · verified 1 · failed 0)", "checks": "All passed</b> — 6 predicates · 484 checks"}},
+    {"op": "deselect"},
+    {"op": "wait", "ms": 1000},
+    {"op": "pick", "starts": "Compressed air tank", "ref": "pk"},
+    {"op": "tool", "text": "Move"},
+    {"op": "wait", "ms": 1000},
+    {"op": "mm", "y": 1205, "ref": "mv", "expect": {"hud": "runs 1 (draft 0 · stale 1 · verified 0 · failed 0)", "checks": "1 failed</b> — C-CLASH · 483 passed", "check_row": "-12.0 < 0.0"}},
+    {"op": "wait", "ms": 1000},
+    {"op": "tool", "text": "Undo", "ref": "u1", "expect": {"checks": "All passed</b> — 6 predicates · 484 checks"}},
+    {"op": "wait", "ms": 1000}
+  ]
+}

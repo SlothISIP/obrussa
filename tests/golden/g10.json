@@ -1,0 +1,6 @@
+{
+  "id": "G10",
+  "scene": "generated compartment STEP: 22x20x19 (~50k faces; ImportStep profiled)",
+  "expect": "n_face>=50k, load<15s, occupancy hole free, RecommendRun+verify, compartment recommend p95",
+  "nightly": true
+}

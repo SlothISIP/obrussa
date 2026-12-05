@@ -1,0 +1,10 @@
+6 cells, 96 lines in the file, 96 valid and in budget
+  k  90  N 128  mean routed  306.667  (12 lines)   <- pick
+  k  90  N   8  mean routed  306.250  (12 lines)
+  k  90  N  32  mean routed  306.167  (12 lines)
+  k  60  N 512  mean routed  306.083  (12 lines)
+  k  90  N 512  mean routed  306.083  (12 lines)
+  k  60  N  32  mean routed  306.000  (12 lines)
+  k  60  N 128  mean routed  306.000  (12 lines)
+  k  60  N   8  mean routed  305.083  (12 lines)
+pick: {"k": 90, "n_draw": 128}

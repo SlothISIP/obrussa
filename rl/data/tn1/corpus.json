@@ -1,0 +1,37 @@
+{
+ "generator": {
+  "exe_sha256": "5d0389ba5904c48ae695ca6faca405a61aac28aa6cc13b02028968e042a0d255",
+  "script": "rl/gen_traynet.py",
+  "script_sha256": "6517ff7c2469e0d9ef99d1fc7ad687cd7a561556ec86eb79f8b8dd5d2762a21e",
+  "source_head": "409a948 (kernel as cf419d4)"
+ },
+ "testA": {
+  "corpus_sha256": "8b70c69deee1915c94d72eefe6d5abbeb8a78c635e53ad227de9d4b8a3100ad3",
+  "dir": "build/traynet/testA",
+  "failed": [],
+  "gen_sha256": "9bc2cc6d85e995ad12da5f72c38b1034080e4cf06d7d27c381e4bb9138ed25fe",
+  "pairs": 270,
+  "planned": 48,
+  "scenes": 48
+ },
+ "testB": {
+  "corpus_sha256": "e8b6289c2d04dee8737889e79100d6b65345e7796d62082aea0b4371bebc2c03",
+  "dir": "build/traynet/testB",
+  "failed": [],
+  "gen_sha256": "0c3e1a7819a46eddfda931335c62d78f62dabe635ce200eef442306b67c4fde0",
+  "pairs": 277,
+  "planned": 48,
+  "scenes": 48
+ },
+ "train": {
+  "corpus_sha256": "392db9be7c58f8d56c0d4d896f9ec529ba98fc477024d7e735595828ee157a85",
+  "dir": "build/traynet/train",
+  "failed": [
+   "tn_f3_s018"
+  ],
+  "gen_sha256": "48da89f9d4cb22e384edef4b904c43b40dabe8efca5bb002273aeb4ca235f691",
+  "pairs": 1118,
+  "planned": 200,
+  "scenes": 199
+ }
+}

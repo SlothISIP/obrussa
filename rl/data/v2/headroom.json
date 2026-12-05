@@ -1,0 +1,148 @@
+{
+ "all": {
+  "best_source": {
+   "A/aim+B/aim": 10,
+   "A/offset": 19,
+   "A/offset+B/offset": 80,
+   "B/aim": 1
+  },
+  "improvable": 110,
+  "index_regret_left": {
+   "1": 8387.6453,
+   "2": 8334.2078,
+   "4": 5050.6453,
+   "8": 3157.5828
+  },
+  "n_pair": 1000,
+  "oracle_solved": 626,
+  "reach": 626,
+  "regret_by_kind": {
+   "bld_apt": [
+    19,
+    173.375
+   ],
+   "bld_factory": [
+    20,
+    196.25
+   ],
+   "bld_house": [
+    21,
+    6852.5723
+   ],
+   "bld_office": [
+    20,
+    196.25
+   ],
+   "car_ev": [
+    3,
+    84.9687
+   ],
+   "car_sedan": [
+    2,
+    129.9425
+   ],
+   "ship_ferry": [
+    24,
+    750.5986
+   ],
+   "ship_naval": [
+    1,
+    3.6883
+   ]
+  },
+  "regret_max": 341,
+  "regret_mean": 13.3988,
+  "regret_p90": 9.8125,
+  "regret_sum": 8387.6453,
+  "rescued": 0,
+  "solved": 626,
+  "tries_per_solved": 34.042,
+  "verified_per_solved": 31.933
+ },
+ "test": {
+  "best_source": {
+   "A/aim+B/aim": 3,
+   "A/offset+B/offset": 20,
+   "B/aim": 1
+  },
+  "improvable": 24,
+  "index_regret_left": {
+   "1": 284.9069,
+   "2": 284.9069,
+   "4": 235.8444,
+   "8": 186.7819
+  },
+  "n_pair": 340,
+  "oracle_solved": 252,
+  "reach": 252,
+  "regret_by_kind": {
+   "bld_factory": [
+    20,
+    196.25
+   ],
+   "car_ev": [
+    3,
+    84.9687
+   ],
+   "ship_naval": [
+    1,
+    3.6883
+   ]
+  },
+  "regret_max": 30.5639,
+  "regret_mean": 1.1306,
+  "regret_p90": 0,
+  "regret_sum": 284.9069,
+  "rescued": 0,
+  "solved": 252,
+  "tries_per_solved": 33.706,
+  "verified_per_solved": 29.881
+ },
+ "train": {
+  "best_source": {
+   "A/aim+B/aim": 7,
+   "A/offset": 19,
+   "A/offset+B/offset": 60
+  },
+  "improvable": 86,
+  "index_regret_left": {
+   "1": 8102.7384,
+   "2": 8049.3009,
+   "4": 4814.8009,
+   "8": 2970.8009
+  },
+  "n_pair": 660,
+  "oracle_solved": 374,
+  "reach": 374,
+  "regret_by_kind": {
+   "bld_apt": [
+    19,
+    173.375
+   ],
+   "bld_house": [
+    21,
+    6852.5723
+   ],
+   "bld_office": [
+    20,
+    196.25
+   ],
+   "car_sedan": [
+    2,
+    129.9425
+   ],
+   "ship_ferry": [
+    24,
+    750.5986
+   ]
+  },
+  "regret_max": 341,
+  "regret_mean": 21.6651,
+  "regret_p90": 10.6875,
+  "regret_sum": 8102.7384,
+  "rescued": 0,
+  "solved": 374,
+  "tries_per_solved": 34.267,
+  "verified_per_solved": 33.316
+ }
+}

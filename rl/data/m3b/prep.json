@@ -1,0 +1,49 @@
+{
+ "cells": {
+  "f1-n500-s10": {
+   "file": "ds.f1-n500-s10.npz",
+   "positives": 894,
+   "rows": 4112,
+   "sha256": "d3e7928c79c466ba070ee309fe35c3ca12122458f094aa7be649338439fb4f37",
+   "tail_positives": 760
+  },
+  "f1-n500-s9": {
+   "file": "ds.f1-n500-s9.npz",
+   "positives": 873,
+   "rows": 4037,
+   "sha256": "9e4ee26c1b7808d812f38e128d6956f70d34824777db821feb99de0fe5da00dc",
+   "tail_positives": 729
+  },
+  "f3-n500-s10": {
+   "file": "ds.f3-n500-s10.npz",
+   "positives": 590,
+   "rows": 3250,
+   "sha256": "32de581e45e812f9a14b537a5606145cd9646dbc28fb08c7a96f1b73a3d4307d",
+   "tail_positives": 590
+  },
+  "f3-n500-s9": {
+   "file": "ds.f3-n500-s9.npz",
+   "positives": 695,
+   "rows": 3384,
+   "sha256": "a457c405144745e3ff5cac49e9a3803fc0833a0f750ca163d56b5203e1573f08",
+   "tail_positives": 683
+  },
+  "f5-n500-s10": {
+   "file": "ds.f5-n500-s10.npz",
+   "positives": 357,
+   "rows": 7071,
+   "sha256": "1086b1e968baeddf073bc0651ab3e14691b21ec566bb94e5c41d12e28bad9e54",
+   "tail_positives": 186
+  },
+  "f5-n500-s9": {
+   "file": "ds.f5-n500-s9.npz",
+   "positives": 487,
+   "rows": 6743,
+   "sha256": "547d63c345594f750e84bb6539a121e868e3827446d2633ef5f2dbf3a4452ae8",
+   "tail_positives": 194
+  }
+ },
+ "neg_keep": 0.25,
+ "tail_positives": 3142,
+ "tail_s": 10.0
+}

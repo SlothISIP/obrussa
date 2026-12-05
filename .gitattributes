@@ -1,0 +1,3 @@
+# Every file is stored and checked out byte for byte. Several tests compare hashes of tracked files,
+# and a line-ending conversion on checkout would change the bytes they read.
+* -text

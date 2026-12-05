@@ -1,0 +1,14 @@
+/build/
+/out/
+/cmake-build-*/
+/vcpkg_installed/
+/.deps/
+/.vs/
+/CMakeUserPresets.json
+*.user
+*.obrussa
+*.obrussa-journal
+compile_commands.json
+/dist/
+
+__pycache__/

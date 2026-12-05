@@ -1,0 +1,5 @@
+{
+  "id": "G6",
+  "scene": "pipe non-ortho port axis",
+  "expect": "C-STRAIGHT and C-ORTHO"
+}

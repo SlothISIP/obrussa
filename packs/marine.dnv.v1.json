@@ -1,0 +1,153 @@
+{
+  "id": "marine.dnv.v1",
+  "edition": {"hash": "b17acb149987558d", "rules": "fb5cc9ea5cec1371"},
+  "note": "Derived from marine.v1. Only the values that carry a clause tag are given grounds, and the rest is unconfirmed (docs/f0-field-review.md §4). The kernel does not read bend_k (F3). This pack is not a proof of compliance with a standard: DNV was read in the 2007 edition and IEC in an unofficial copy.",
+  "eps_mm": 0.05,
+  "safety_margin_mm": 1.0,
+  "tess_deflection_max_mm": 0.2,
+  "pipe_ortho_deg": 5.0,
+  "solver_timeout_s": 8.0,
+  "candidate_n": 3,
+  "cell_mm_min": 2.0,
+  "cell_mm_max": 20.0,
+  "cable_bend_extra": 15,
+  "pipe_elbow_extra": 80,
+  "wall_milli": 1000,
+  "wall_band_cells": 0,
+  "tray_fill_max": 0.4,
+  "clip_span_mm": {
+    "cable": 400,
+    "pipe": 1500
+  },
+  "clip_end_mm": 150,
+  "redundancy_sep_mm": 1000,
+  "queue_order": [
+    "hv",
+    "fuel",
+    "water_waste",
+    "water_potable",
+    "lv_power",
+    "lv_signal",
+    "air",
+    "other"
+  ],
+  "bend_k": {
+    "unshielded": 4,
+    "shielded": 5,
+    "bundle": 6,
+    "ethernet": 4,
+    "hv": 12
+  },
+  "segregation_mm": {
+    "lv_power": {
+      "lv_power": 0,
+      "lv_signal": 50,
+      "hv": 300,
+      "water_potable": 100,
+      "water_waste": 100,
+      "fuel": 200,
+      "air": 50,
+      "other": 50
+    },
+    "lv_signal": {
+      "lv_power": 50,
+      "lv_signal": 0,
+      "hv": 300,
+      "water_potable": 100,
+      "water_waste": 100,
+      "fuel": 200,
+      "air": 50,
+      "other": 50
+    },
+    "hv": {
+      "lv_power": 300,
+      "lv_signal": 300,
+      "hv": 0,
+      "water_potable": 200,
+      "water_waste": 200,
+      "fuel": 300,
+      "air": 100,
+      "other": 100
+    },
+    "water_potable": {
+      "lv_power": 100,
+      "lv_signal": 100,
+      "hv": 200,
+      "water_potable": 0,
+      "water_waste": 50,
+      "fuel": 150,
+      "air": 50,
+      "other": 50
+    },
+    "water_waste": {
+      "lv_power": 100,
+      "lv_signal": 100,
+      "hv": 200,
+      "water_potable": 50,
+      "water_waste": 0,
+      "fuel": 150,
+      "air": 50,
+      "other": 50
+    },
+    "fuel": {
+      "lv_power": 200,
+      "lv_signal": 200,
+      "hv": 300,
+      "water_potable": 150,
+      "water_waste": 150,
+      "fuel": 0,
+      "air": 100,
+      "other": 100
+    },
+    "air": {
+      "lv_power": 50,
+      "lv_signal": 50,
+      "hv": 100,
+      "water_potable": 50,
+      "water_waste": 50,
+      "fuel": 100,
+      "air": 0,
+      "other": 50
+    },
+    "other": {
+      "lv_power": 50,
+      "lv_signal": 50,
+      "hv": 100,
+      "water_potable": 50,
+      "water_waste": 50,
+      "fuel": 100,
+      "air": 50,
+      "other": 0
+    }
+  },
+  "sources": {
+    "eps_mm": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "safety_margin_mm": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "tess_deflection_max_mm": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "solver_timeout_s": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "candidate_n": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "cell_mm_min": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "cell_mm_max": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "cable_bend_extra": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "pipe_elbow_extra": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "wall_milli": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "wall_band_cells": "kernel tuning value (not a value from a rule, inherited from marine.v1)",
+    "pipe_ortho_deg": "unconfirmed (inherited from marine.v1, no clause)",
+    "tray_fill_max": "unconfirmed (inherited from marine.v1, no clause)",
+    "clip_end_mm": "unconfirmed (inherited from marine.v1, no clause)",
+    "redundancy_sep_mm": "unconfirmed (inherited from marine.v1, no clause)",
+    "clip_span_mm": "unconfirmed (inherited from marine.v1, no clause)",
+    "clip_span_mm.cable": "IEC 60092-352:2005 §3.19: supports of a horizontal run at most 400 mm apart (grade A, unofficial copy). The free length outside a tray is read as this support spacing (in-house reading, F6)",
+    "clip_span_mm.pipe": "unconfirmed (inherited from marine.v1, no clause)",
+    "bend_k": "unconfirmed (inherited from marine.v1, no clause). The kernel does not read this key (F3)",
+    "bend_k.unshielded": "IEC 60092-352:2005 Table 4: unarmoured cable, 4D up to an outer diameter of 25 mm and 6D above 25 mm (grade A, unofficial copy). The kernel does not read it",
+    "bend_k.hv": "IEC 60092-352:2005 Table 4A: high voltage, the larger of 12D for single core and 9D for three core (grade A, unofficial copy). DNV follows the maker's value. The kernel does not read it",
+    "segregation_mm": "unconfirmed (inherited from marine.v1, no clause)",
+    "segregation_mm.hv.lv_power": "DNV Rules for Classification of Ships 2007-01 Pt.4 Ch.8 Sec.10 C202 b: high voltage cables at least 300 mm from low voltage and control cables (except behind an earthed metal partition or pipe) (grade A, old edition, not compared with the current edition)",
+    "segregation_mm.hv.lv_signal": "DNV Rules for Classification of Ships 2007-01 Pt.4 Ch.8 Sec.10 C202 b: high voltage cables at least 300 mm from low voltage and control cables (except behind an earthed metal partition or pipe) (grade A, old edition, not compared with the current edition)",
+    "segregation_mm.lv_power.hv": "DNV Rules for Classification of Ships 2007-01 Pt.4 Ch.8 Sec.10 C202 b: high voltage cables at least 300 mm from low voltage and control cables (except behind an earthed metal partition or pipe) (grade A, old edition, not compared with the current edition)",
+    "segregation_mm.lv_signal.hv": "DNV Rules for Classification of Ships 2007-01 Pt.4 Ch.8 Sec.10 C202 b: high voltage cables at least 300 mm from low voltage and control cables (except behind an earthed metal partition or pipe) (grade A, old edition, not compared with the current edition)",
+    "segregation_mm.lv_power.lv_signal": "DNV Rules for Classification of Ships 2007-01 Pt.4 Ch.8 Sec.10 C203 guidance: unscreened control cables are allowed 50 mm on a tray (grade A, old edition). An allowance, not a requirement",
+    "segregation_mm.lv_signal.lv_power": "DNV Rules for Classification of Ships 2007-01 Pt.4 Ch.8 Sec.10 C203 guidance: unscreened control cables are allowed 50 mm on a tray (grade A, old edition). An allowance, not a requirement"
+  }
+}

@@ -1,0 +1,14 @@
+# The R-2 trainer's environment (rl/ranker.py train and eval) and R-3b's GNN (pytorch, CPU, float64).
+# Create it once:
+#   conda env create -p .deps/rl -f rl/environment.yml
+# pytorch comes from conda-forge, not the PyTorch pip wheel: the wheel's libiomp5md.dll and conda-forge's
+# libomp.dll load together and abort (OMP Error #15, measured 2026-09-25).
+# export and zero need only the standard library. The kernel never links any of this.
+name: obrussa-rl
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy=2.3
+  - pytorch=2.10=cpu*
